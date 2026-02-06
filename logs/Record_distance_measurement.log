@@ -1,0 +1,150 @@
+2026-02-06 21:09:34 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:34 - INFO - 请求参数: {
+  "origins": "104.0667,30.6667",
+  "destination": "103.7661,29.5523",
+  "type": "0",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:34 - INFO - 响应状态码: 200
+2026-02-06 21:09:34 - INFO - 响应体: {
+  "status": "1",
+  "info": "OK",
+  "infocode": "10000",
+  "count": "1",
+  "results": [
+    {
+      "origin_id": "1",
+      "dest_id": "1",
+      "distance": "127386",
+      "duration": "0"
+    }
+  ]
+}
+2026-02-06 21:09:34 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:34 - INFO - 请求参数: {
+  "origins": "104.0667,30.6667",
+  "destination": "103.7661,29.5523",
+  "type": "1",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:35 - INFO - 响应状态码: 200
+2026-02-06 21:09:35 - INFO - 响应体: {
+  "status": "1",
+  "info": "OK",
+  "infocode": "10000",
+  "count": "1",
+  "results": [
+    {
+      "origin_id": "1",
+      "dest_id": "1",
+      "distance": "143897",
+      "duration": "6649"
+    }
+  ]
+}
+2026-02-06 21:09:35 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:35 - INFO - 请求参数: {
+  "origins": "104.065861,30.657401",
+  "destination": "104.078560,30.656390",
+  "type": "3",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:35 - INFO - 响应状态码: 200
+2026-02-06 21:09:35 - INFO - 响应体: {
+  "status": "1",
+  "info": "OK",
+  "infocode": "10000",
+  "count": "1",
+  "results": [
+    {
+      "origin_id": "1",
+      "dest_id": "1",
+      "distance": "1540",
+      "duration": "1519"
+    }
+  ]
+}
+2026-02-06 21:09:35 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:35 - INFO - 请求参数: {
+  "origins": "",
+  "destination": "104.078560,30.656390",
+  "type": "0",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:35 - INFO - 响应状态码: 200
+2026-02-06 21:09:35 - INFO - 响应体: {
+  "status": "0",
+  "info": "MISSING_REQUIRED_PARAMS",
+  "infocode": "20001",
+  "results": []
+}
+2026-02-06 21:09:35 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:35 - INFO - 请求参数: {
+  "origins": "104.065861,30.657401",
+  "destination": "",
+  "type": "0",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:36 - INFO - 响应状态码: 200
+2026-02-06 21:09:36 - INFO - 响应体: {
+  "status": "0",
+  "info": "MISSING_REQUIRED_PARAMS",
+  "infocode": "20001",
+  "results": []
+}
+2026-02-06 21:09:36 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:36 - INFO - 请求参数: {
+  "origins": "104.0667,30.6667",
+  "destination": "104.0667,30.6667",
+  "type": "@",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:36 - INFO - 响应状态码: 200
+2026-02-06 21:09:36 - INFO - 响应体: {
+  "status": "1",
+  "info": "OK",
+  "infocode": "10000",
+  "count": "1",
+  "results": [
+    {
+      "origin_id": "1",
+      "dest_id": "1",
+      "distance": "1",
+      "duration": "1"
+    }
+  ]
+}
+2026-02-06 21:09:36 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:36 - INFO - 请求参数: {
+  "origins": "zvx.fsasfs,zx.cssc",
+  "destination": "xzz.zccz,cz.sscs",
+  "type": "@",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:36 - INFO - 响应状态码: 200
+2026-02-06 21:09:36 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_PARAMS",
+  "infocode": "20000",
+  "results": []
+}
+2026-02-06 21:09:37 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:37 - INFO - 请求参数: {
+  "origins": "104.0667,30.6667",
+  "destination": "104.0667,30.6667",
+  "type": "1",
+  "output": "JSON"
+}
+2026-02-06 21:09:37 - INFO - 响应状态码: 200
+2026-02-06 21:09:37 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_USER_KEY",
+  "infocode": "10001"
+}

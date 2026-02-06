@@ -1,0 +1,1674 @@
+响应的参数为: {
+  "status": "1",
+  "info": "OK",
+  "infocode": "10000",
+  "count": "1",
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "districts": [
+    {
+      "citycode": [],
+      "adcode": "510000",
+      "name": "四川省",
+      "center": "104.076452,30.651696",
+      "level": "province",
+      "districts": [
+        {
+          "citycode": "0839",
+          "adcode": "510800",
+          "name": "广元市",
+          "center": "105.844004,32.435774",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0839",
+              "adcode": "510812",
+              "name": "朝天区",
+              "center": "105.882848,32.651352",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0839",
+              "adcode": "510824",
+              "name": "苍溪县",
+              "center": "105.934756,31.731709",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0839",
+              "adcode": "510811",
+              "name": "昭化区",
+              "center": "105.957612,32.333173",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0839",
+              "adcode": "510823",
+              "name": "剑阁县",
+              "center": "105.524699,32.288681",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0839",
+              "adcode": "510822",
+              "name": "青川县",
+              "center": "105.238498,32.575821",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0839",
+              "adcode": "510802",
+              "name": "利州区",
+              "center": "105.845307,32.433756",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0839",
+              "adcode": "510821",
+              "name": "旺苍县",
+              "center": "106.290124,32.229074",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0817",
+          "adcode": "511300",
+          "name": "南充市",
+          "center": "106.110565,30.837235",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0817",
+              "adcode": "511321",
+              "name": "南部县",
+              "center": "106.036349,31.348255",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0817",
+              "adcode": "511322",
+              "name": "营山县",
+              "center": "106.565524,31.077057",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0817",
+              "adcode": "511304",
+              "name": "嘉陵区",
+              "center": "106.07208,30.758831",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0817",
+              "adcode": "511325",
+              "name": "西充县",
+              "center": "105.900894,30.995546",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0817",
+              "adcode": "511302",
+              "name": "顺庆区",
+              "center": "106.092327,30.797366",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0817",
+              "adcode": "511381",
+              "name": "阆中市",
+              "center": "106.005046,31.558356",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0817",
+              "adcode": "511323",
+              "name": "蓬安县",
+              "center": "106.412156,31.028537",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0817",
+              "adcode": "511303",
+              "name": "高坪区",
+              "center": "106.118931,30.781284",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0817",
+              "adcode": "511324",
+              "name": "仪陇县",
+              "center": "106.303082,31.271693",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0827",
+          "adcode": "511900",
+          "name": "巴中市",
+          "center": "106.747548,31.867853",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0827",
+              "adcode": "511902",
+              "name": "巴州区",
+              "center": "106.76887,31.851458",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0827",
+              "adcode": "511922",
+              "name": "南江县",
+              "center": "106.828697,32.346589",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0827",
+              "adcode": "511923",
+              "name": "平昌县",
+              "center": "107.103613,31.560436",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0827",
+              "adcode": "511921",
+              "name": "通江县",
+              "center": "107.245033,31.911705",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0827",
+              "adcode": "511903",
+              "name": "恩阳区",
+              "center": "106.634651,31.796476",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0838",
+          "adcode": "510600",
+          "name": "德阳市",
+          "center": "104.397795,31.127449",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0838",
+              "adcode": "510682",
+              "name": "什邡市",
+              "center": "104.167345,31.12655",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0838",
+              "adcode": "510623",
+              "name": "中江县",
+              "center": "104.678601,31.03327",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0838",
+              "adcode": "510604",
+              "name": "罗江区",
+              "center": "104.510457,31.317388",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0838",
+              "adcode": "510683",
+              "name": "绵竹市",
+              "center": "104.220679,31.339251",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0838",
+              "adcode": "510603",
+              "name": "旌阳区",
+              "center": "104.417061,31.143335",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0838",
+              "adcode": "510681",
+              "name": "广汉市",
+              "center": "104.282204,30.977264",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0816",
+          "adcode": "510700",
+          "name": "绵阳市",
+          "center": "104.679127,31.467673",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0816",
+              "adcode": "510781",
+              "name": "江油市",
+              "center": "104.74564,31.778572",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0816",
+              "adcode": "510725",
+              "name": "梓潼县",
+              "center": "105.170746,31.642635",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0816",
+              "adcode": "510704",
+              "name": "游仙区",
+              "center": "104.766136,31.473788",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0816",
+              "adcode": "510722",
+              "name": "三台县",
+              "center": "105.093722,31.095826",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0816",
+              "adcode": "510703",
+              "name": "涪城区",
+              "center": "104.756917,31.455192",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0816",
+              "adcode": "510727",
+              "name": "平武县",
+              "center": "104.555481,32.409684",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0816",
+              "adcode": "510726",
+              "name": "北川羌族自治县",
+              "center": "104.468163,31.617192",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0816",
+              "adcode": "510723",
+              "name": "盐亭县",
+              "center": "105.389453,31.208362",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0816",
+              "adcode": "510705",
+              "name": "安州区",
+              "center": "104.567543,31.534319",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510100",
+          "name": "成都市",
+          "center": "104.066301,30.572961",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "彭州市",
+              "center": "103.957706,30.990463",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "简阳市",
+              "center": "104.547644,30.410937",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "蒲江县",
+              "center": "103.506478,30.197558",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "双流区",
+              "center": "103.92342,30.574884",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "青羊区",
+              "center": "104.062415,30.674583",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "金牛区",
+              "center": "104.052236,30.691359",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "大邑县",
+              "center": "103.51226,30.573004",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "温江区",
+              "center": "103.856423,30.681956",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "崇州市",
+              "center": "103.673025,30.630183",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "锦江区",
+              "center": "104.117262,30.598726",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "金堂县",
+              "center": "104.411871,30.86203",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "邛崃市",
+              "center": "103.464176,30.41029",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "新津区",
+              "center": "103.810906,30.410404",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "武侯区",
+              "center": "104.043246,30.641849",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "都江堰市",
+              "center": "103.647193,30.988763",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "郫都区",
+              "center": "103.900486,30.795113",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "龙泉驿区",
+              "center": "104.27536,30.556808",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510113",
+              "name": "青白江区",
+              "center": "104.251342,30.8786",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "成华区",
+              "center": "104.101452,30.659966",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "新都区",
+              "center": "104.158593,30.823568",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0826",
+          "adcode": "511600",
+          "name": "广安市",
+          "center": "106.632647,30.456354",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0826",
+              "adcode": "511623",
+              "name": "邻水县",
+              "center": "106.930242,30.334911",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0826",
+              "adcode": "511602",
+              "name": "广安区",
+              "center": "106.641628,30.473943",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0826",
+              "adcode": "511621",
+              "name": "岳池县",
+              "center": "106.440056,30.538656",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0826",
+              "adcode": "511622",
+              "name": "武胜县",
+              "center": "106.295945,30.349493",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0826",
+              "adcode": "511681",
+              "name": "华蓥市",
+              "center": "106.783151,30.390439",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0826",
+              "adcode": "511603",
+              "name": "前锋区",
+              "center": "106.886039,30.496059",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0818",
+          "adcode": "511700",
+          "name": "达州市",
+          "center": "107.46778,31.209278",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0818",
+              "adcode": "511724",
+              "name": "大竹县",
+              "center": "107.204702,30.736222",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0818",
+              "adcode": "511725",
+              "name": "渠县",
+              "center": "106.973114,30.836504",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0818",
+              "adcode": "511702",
+              "name": "通川区",
+              "center": "107.505053,31.214665",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0818",
+              "adcode": "511703",
+              "name": "达川区",
+              "center": "107.511736,31.196573",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0818",
+              "adcode": "511781",
+              "name": "万源市",
+              "center": "108.034393,32.081698",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0818",
+              "adcode": "511723",
+              "name": "开江县",
+              "center": "107.868609,31.082945",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0818",
+              "adcode": "511722",
+              "name": "宣汉县",
+              "center": "107.727198,31.353845",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0825",
+          "adcode": "510900",
+          "name": "遂宁市",
+          "center": "105.592602,30.53268",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0825",
+              "adcode": "510923",
+              "name": "大英县",
+              "center": "105.236852,30.594472",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0825",
+              "adcode": "510981",
+              "name": "射洪市",
+              "center": "105.388366,30.871079",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0825",
+              "adcode": "510921",
+              "name": "蓬溪县",
+              "center": "105.707498,30.75763",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0825",
+              "adcode": "510904",
+              "name": "安居区",
+              "center": "105.45636,30.355091",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0825",
+              "adcode": "510903",
+              "name": "船山区",
+              "center": "105.568359,30.526201",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0832",
+          "adcode": "512000",
+          "name": "资阳市",
+          "center": "104.627265,30.129236",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0832",
+              "adcode": "512022",
+              "name": "乐至县",
+              "center": "105.019823,30.275418",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0832",
+              "adcode": "512021",
+              "name": "安岳县",
+              "center": "105.35551,30.103623",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0832",
+              "adcode": "512002",
+              "name": "雁江区",
+              "center": "104.676814,30.107778",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "1833",
+          "adcode": "511400",
+          "name": "眉山市",
+          "center": "103.848417,30.077113",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "1833",
+              "adcode": "511421",
+              "name": "仁寿县",
+              "center": "104.133931,29.995638",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1833",
+              "adcode": "511424",
+              "name": "丹棱县",
+              "center": "103.512859,30.014398",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1833",
+              "adcode": "511423",
+              "name": "洪雅县",
+              "center": "103.365035,29.915828",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1833",
+              "adcode": "511403",
+              "name": "彭山区",
+              "center": "103.872852,30.193278",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1833",
+              "adcode": "511402",
+              "name": "东坡区",
+              "center": "103.831868,30.041956",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1833",
+              "adcode": "511425",
+              "name": "青神县",
+              "center": "103.846596,29.831302",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "1832",
+          "adcode": "511000",
+          "name": "内江市",
+          "center": "105.057992,29.58021",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "1832",
+              "adcode": "511025",
+              "name": "资中县",
+              "center": "104.851874,29.763419",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1832",
+              "adcode": "511024",
+              "name": "威远县",
+              "center": "104.669032,29.527456",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1832",
+              "adcode": "511011",
+              "name": "东兴区",
+              "center": "105.076107,29.593528",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1832",
+              "adcode": "511083",
+              "name": "隆昌市",
+              "center": "105.287507,29.339408",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "1832",
+              "adcode": "511002",
+              "name": "市中区",
+              "center": "105.06759,29.587091",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0833",
+          "adcode": "511100",
+          "name": "乐山市",
+          "center": "103.766085,29.552275",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0833",
+              "adcode": "511126",
+              "name": "夹江县",
+              "center": "103.571313,29.738143",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511124",
+              "name": "井研县",
+              "center": "104.06968,29.65165",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511111",
+              "name": "沙湾区",
+              "center": "103.550118,29.412404",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511112",
+              "name": "五通桥区",
+              "center": "103.818024,29.406837",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511113",
+              "name": "金口河区",
+              "center": "103.078597,29.244345",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511123",
+              "name": "犍为县",
+              "center": "103.949231,29.208118",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511132",
+              "name": "峨边彝族自治县",
+              "center": "103.262048,29.230426",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511129",
+              "name": "沐川县",
+              "center": "103.902691,28.956394",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511133",
+              "name": "马边彝族自治县",
+              "center": "103.546347,28.83552",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511102",
+              "name": "市中区",
+              "center": "103.761329,29.555374",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0833",
+              "adcode": "511181",
+              "name": "峨眉山市",
+              "center": "103.484557,29.601189",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0813",
+          "adcode": "510300",
+          "name": "自贡市",
+          "center": "104.779307,29.33924",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0813",
+              "adcode": "510321",
+              "name": "荣县",
+              "center": "104.417438,29.445461",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0813",
+              "adcode": "510304",
+              "name": "大安区",
+              "center": "104.773982,29.36371",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0813",
+              "adcode": "510322",
+              "name": "富顺县",
+              "center": "104.975193,29.181779",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0813",
+              "adcode": "510302",
+              "name": "自流井区",
+              "center": "104.777182,29.337295",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0813",
+              "adcode": "510311",
+              "name": "沿滩区",
+              "center": "104.873826,29.27208",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0813",
+              "adcode": "510303",
+              "name": "贡井区",
+              "center": "104.704179,29.333764",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0830",
+          "adcode": "510500",
+          "name": "泸州市",
+          "center": "105.441866,28.87098",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0830",
+              "adcode": "510521",
+              "name": "泸县",
+              "center": "105.381879,29.1516",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0830",
+              "adcode": "510504",
+              "name": "龙马潭区",
+              "center": "105.437751,28.913257",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0830",
+              "adcode": "510503",
+              "name": "纳溪区",
+              "center": "105.371324,28.772888",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0830",
+              "adcode": "510524",
+              "name": "叙永县",
+              "center": "105.444777,28.155631",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0830",
+              "adcode": "510525",
+              "name": "古蔺县",
+              "center": "105.812694,28.038763",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0830",
+              "adcode": "510502",
+              "name": "江阳区",
+              "center": "105.434982,28.87881",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0830",
+              "adcode": "510522",
+              "name": "合江县",
+              "center": "105.831011,28.811278",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0831",
+          "adcode": "511500",
+          "name": "宜宾市",
+          "center": "104.642826,28.752354",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0831",
+              "adcode": "511524",
+              "name": "长宁县",
+              "center": "104.920643,28.582866",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511503",
+              "name": "南溪区",
+              "center": "104.969147,28.846366",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511526",
+              "name": "珙县",
+              "center": "104.708986,28.439514",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511528",
+              "name": "兴文县",
+              "center": "105.236207,28.303669",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511523",
+              "name": "江安县",
+              "center": "105.066982,28.723797",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511527",
+              "name": "筠连县",
+              "center": "104.511159,28.167981",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511502",
+              "name": "翠屏区",
+              "center": "104.619853,28.766537",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511529",
+              "name": "屏山县",
+              "center": "104.346138,28.82867",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511525",
+              "name": "高县",
+              "center": "104.517748,28.436166",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0831",
+              "adcode": "511504",
+              "name": "叙州区",
+              "center": "104.533244,28.690068",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0834",
+          "adcode": "513400",
+          "name": "凉山彝族自治州",
+          "center": "102.267713,27.881396",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0834",
+              "adcode": "513435",
+              "name": "甘洛县",
+              "center": "102.771441,28.959131",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513422",
+              "name": "木里藏族自治县",
+              "center": "101.280216,27.928736",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513436",
+              "name": "美姑县",
+              "center": "103.132359,28.328591",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513437",
+              "name": "雷波县",
+              "center": "103.571705,28.263202",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513434",
+              "name": "越西县",
+              "center": "102.507467,28.639874",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513429",
+              "name": "布拖县",
+              "center": "102.809157,27.7121",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513428",
+              "name": "普格县",
+              "center": "102.540901,27.376413",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513433",
+              "name": "冕宁县",
+              "center": "102.176622,28.550145",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513423",
+              "name": "盐源县",
+              "center": "101.509038,27.422593",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513430",
+              "name": "金阳县",
+              "center": "103.248786,27.696735",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513402",
+              "name": "会理市",
+              "center": "102.244774,26.655047",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513424",
+              "name": "德昌县",
+              "center": "102.175661,27.402832",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513401",
+              "name": "西昌市",
+              "center": "102.264166,27.89441",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513431",
+              "name": "昭觉县",
+              "center": "102.839849,28.015301",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513426",
+              "name": "会东县",
+              "center": "102.577979,26.634744",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513432",
+              "name": "喜德县",
+              "center": "102.412451,28.306429",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0834",
+              "adcode": "513427",
+              "name": "宁南县",
+              "center": "102.751587,27.061431",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0812",
+          "adcode": "510400",
+          "name": "攀枝花市",
+          "center": "101.729116,26.558645",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0812",
+              "adcode": "510421",
+              "name": "米易县",
+              "center": "102.111073,26.896372",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0812",
+              "adcode": "510422",
+              "name": "盐边县",
+              "center": "101.854027,26.682611",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0812",
+              "adcode": "510411",
+              "name": "仁和区",
+              "center": "101.738615,26.497796",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0812",
+              "adcode": "510402",
+              "name": "东区",
+              "center": "101.704129,26.546484",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0812",
+              "adcode": "510403",
+              "name": "西区",
+              "center": "101.630557,26.5977",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0836",
+          "adcode": "513300",
+          "name": "甘孜藏族自治州",
+          "center": "101.96231,30.04952",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0836",
+              "adcode": "513332",
+              "name": "石渠县",
+              "center": "98.102938,32.978728",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513328",
+              "name": "甘孜县",
+              "center": "99.991683,31.622731",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513330",
+              "name": "德格县",
+              "center": "98.580914,31.806118",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513327",
+              "name": "炉霍县",
+              "center": "100.676014,31.390657",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513329",
+              "name": "新龙县",
+              "center": "100.311569,30.93917",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513331",
+              "name": "白玉县",
+              "center": "98.824025,31.209669",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513326",
+              "name": "道孚县",
+              "center": "101.125157,30.979486",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513301",
+              "name": "康定市",
+              "center": "101.95687,29.998544",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513334",
+              "name": "理塘县",
+              "center": "100.269145,29.994228",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513335",
+              "name": "巴塘县",
+              "center": "99.110555,30.00533",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513325",
+              "name": "雅江县",
+              "center": "101.014366,30.031498",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513337",
+              "name": "稻城县",
+              "center": "100.297369,29.03791",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513336",
+              "name": "乡城县",
+              "center": "99.798116,28.931081",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513324",
+              "name": "九龙县",
+              "center": "101.507294,29.000347",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513338",
+              "name": "得荣县",
+              "center": "99.286366,28.713085",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513323",
+              "name": "丹巴县",
+              "center": "101.89054,30.878618",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513322",
+              "name": "泸定县",
+              "center": "102.234814,29.914103",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0836",
+              "adcode": "513333",
+              "name": "色达县",
+              "center": "100.333011,32.268541",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0835",
+          "adcode": "511800",
+          "name": "雅安市",
+          "center": "103.041538,30.009998",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0835",
+              "adcode": "511827",
+              "name": "宝兴县",
+              "center": "102.824826,30.252469",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0835",
+              "adcode": "511802",
+              "name": "雨城区",
+              "center": "103.032868,30.005718",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0835",
+              "adcode": "511822",
+              "name": "荥经县",
+              "center": "102.846537,29.793254",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0835",
+              "adcode": "511824",
+              "name": "石棉县",
+              "center": "102.358364,29.230963",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0835",
+              "adcode": "511823",
+              "name": "汉源县",
+              "center": "102.650417,29.344275",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0835",
+              "adcode": "511825",
+              "name": "天全县",
+              "center": "102.771745,30.05728",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0835",
+              "adcode": "511826",
+              "name": "芦山县",
+              "center": "102.933618,30.145077",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0835",
+              "adcode": "511803",
+              "name": "名山区",
+              "center": "103.109238,30.069837",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "0837",
+          "adcode": "513200",
+          "name": "阿坝藏族羌族自治州",
+          "center": "102.224504,31.899427",
+          "level": "city",
+          "districts": [
+            {
+              "citycode": "0837",
+              "adcode": "513225",
+              "name": "九寨沟县",
+              "center": "104.2426,33.252008",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513231",
+              "name": "阿坝县",
+              "center": "101.706548,32.902387",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513233",
+              "name": "红原县",
+              "center": "102.544395,32.790841",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513228",
+              "name": "黑水县",
+              "center": "102.987592,32.069268",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513226",
+              "name": "金川县",
+              "center": "102.063821,31.47625",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513201",
+              "name": "马尔康市",
+              "center": "102.206386,31.905799",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513222",
+              "name": "理县",
+              "center": "103.163284,31.435831",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513224",
+              "name": "松潘县",
+              "center": "103.60428,32.655685",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513227",
+              "name": "小金县",
+              "center": "102.362984,30.995823",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513221",
+              "name": "汶川县",
+              "center": "103.590185,31.476875",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513223",
+              "name": "茂县",
+              "center": "103.85332,31.681727",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513232",
+              "name": "若尔盖县",
+              "center": "102.96738,33.578503",
+              "level": "district",
+              "districts": []
+            },
+            {
+              "citycode": "0837",
+              "adcode": "513230",
+              "name": "壤塘县",
+              "center": "100.978526,32.265796",
+              "level": "district",
+              "districts": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

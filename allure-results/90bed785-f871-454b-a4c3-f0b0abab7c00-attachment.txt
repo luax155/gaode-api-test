@@ -1,0 +1,20 @@
+2026-02-06 21:09:46 - INFO - 请求URL: https://restapi.amap.com/v3/place/polygon
+2026-02-06 21:09:46 - INFO - 请求参数: {
+  "polygon": "zzc.vzv30.6636|104.vzvz,30.6636|104.zvzv,30.5753|103.zvvz,30.zvzv|103.zvvv,30.zvzv",
+  "keywords": "打怪兽升级|怪兽|升级",
+  "types": "222222",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:46 - INFO - 响应状态码: 200
+2026-02-06 21:09:46 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "0",
+  "infocode": "10000",
+  "pois": [],
+  "status": "1",
+  "info": "OK"
+}

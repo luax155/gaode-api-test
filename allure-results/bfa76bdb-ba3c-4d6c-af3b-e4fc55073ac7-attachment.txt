@@ -1,0 +1,15 @@
+2026-02-06 21:09:36 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:36 - INFO - 请求参数: {
+  "origins": "zvx.fsasfs,zx.cssc",
+  "destination": "xzz.zccz,cz.sscs",
+  "type": "@",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:36 - INFO - 响应状态码: 200
+2026-02-06 21:09:36 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_PARAMS",
+  "infocode": "20000",
+  "results": []
+}

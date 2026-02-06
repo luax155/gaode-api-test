@@ -1,0 +1,60 @@
+2026-02-06 21:09:39 - INFO - 请求URL: https://restapi.amap.com/v3/geocode/regeo
+2026-02-06 21:09:39 - INFO - 请求参数: {
+  "location": "116.481488,39.990464",
+  "poitype": "050100",
+  "radius": "3000",
+  "output": "JSON",
+  "batch": "false",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:39 - INFO - 响应状态码: 200
+2026-02-06 21:09:39 - INFO - 响应体: {
+  "status": "1",
+  "info": "OK",
+  "infocode": "10000",
+  "regeocode": {
+    "formatted_address": "北京市朝阳区望京街道方恒国际中心B座",
+    "addressComponent": {
+      "country": "中国",
+      "province": "北京市",
+      "city": [],
+      "citycode": "010",
+      "district": "朝阳区",
+      "adcode": "110105",
+      "township": "望京街道",
+      "towncode": "110105026000",
+      "neighborhood": {
+        "name": "方恒国际中心",
+        "type": "商务住宅;楼宇;商住两用楼宇"
+      },
+      "building": {
+        "name": "方恒国际中心B座",
+        "type": "商务住宅;楼宇;商务写字楼"
+      },
+      "streetNumber": {
+        "street": "阜通东大街",
+        "number": "6号",
+        "location": "116.482086,39.990496",
+        "direction": "东",
+        "distance": "51.0778"
+      },
+      "businessAreas": [
+        {
+          "location": "116.466485,39.995197",
+          "name": "望京",
+          "id": "110105"
+        },
+        {
+          "location": "116.494721,39.973688",
+          "name": "酒仙桥",
+          "id": "110105"
+        },
+        {
+          "location": "116.489469,39.979031",
+          "name": "大山子",
+          "id": "110105"
+        }
+      ]
+    }
+  }
+}

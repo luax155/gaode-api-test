@@ -1,0 +1,15 @@
+2026-02-06 21:09:49 - INFO - 请求URL: https://restapi.amap.com/v3/place/around
+2026-02-06 21:09:49 - INFO - 请求参数: {
+  "location": "103.731471,29.559818",
+  "keywords": "餐饮服务|中餐厅",
+  "types": "050100",
+  "city": "511100",
+  "radius": "1000",
+  "sortrule": "weight"
+}
+2026-02-06 21:09:49 - INFO - 响应状态码: 200
+2026-02-06 21:09:49 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_USER_KEY",
+  "infocode": "10001"
+}

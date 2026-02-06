@@ -1,0 +1,4763 @@
+2026-02-06 21:09:47 - INFO - 请求URL: https://restapi.amap.com/v3/place/around
+2026-02-06 21:09:47 - INFO - 请求参数: {
+  "location": "103.731471,29.559818",
+  "keywords": "餐饮服务|中餐厅",
+  "types": "050100",
+  "city": "511100",
+  "radius": "1000",
+  "sortrule": "weight",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:47 - INFO - 响应状态码: 200
+2026-02-06 21:09:47 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "97",
+  "infocode": "10000",
+  "pois": [
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "特色菜系",
+      "importance": [],
+      "biz_ext": {
+        "cost": "27.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "4.4",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/8e7221fe957161f5a8f09dfe0976456e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/fe3f31812f12f58902e0c129d18ce325"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B03410P84N/comment/content_media_external_file_2099_1765631264769_95676914.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13378348382",
+      "id": "B03410P84N",
+      "address": "肖坝路满庭芳花样年华2-2-1",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "牛肉混排骨香锅,牛肉混排骨干锅,干锅鸭舌,香锅猪蹄,香锅掌中宝,干锅兔,香锅排骨,香锅兔,干锅牛蛙,香锅鱿鱼,干锅肥肠,香锅牛肉,干锅虾,香锅记,香锅虾,素菜,双人餐",
+      "name": "三锅鼎盛(嘉州新城生活广场店)",
+      "location": "103.731973,29.556958",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "423",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "110.00",
+        "opentime2": "周一至周日 11:30-13:30,17:00-21:00",
+        "rating": "4.4",
+        "open_time": "11:30-13:30 17:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/file_media_Photo_23941_IMG_1759377889_23304_IMG_20251002_120309_jpg_ss__1762482031781_69619966.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084470_ss__1760616773903_56863762.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084494_ss__1760616773904_44888923.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2448595",
+      "id": "B0LAFSRQ0O",
+      "address": "肖坝路733号1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "冰川茄子,煎攘豆腐,砂锅炖江团,樟茶鸭方,回锅多宝鱼,游龙鳝段,夫妻肺片,糖蒜连肝肉,桂花松露银芽焗海虾,泰国香米烩螃蟹,鱼腥草渡鲈鱼,新派毛血旺,泉水牛腱,鸡枞拌辣木苗,脆爆胖芽,口味跳跳虾,马蹄饼,生煎牛仔骨,螃蟹,鲈鱼",
+      "name": "聚义餐",
+      "location": "103.729485,29.556432",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "276",
+      "keytag": "牛肉面",
+      "importance": [],
+      "biz_ext": {
+        "cost": "23.00",
+        "opentime2": "周一至周日 09:00-22:00",
+        "rating": "4.0",
+        "open_time": "09:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;清真菜馆",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/query_pic?id=st1c70706a-ddd6-4231-b85f-91ffd4561d53&user=search&operate=original"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/123598cefeb2f61bf3b8b63b5b40ac5f"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/be92d61d9d05311d210dae9c1fe80340"
+        }
+      ],
+      "building": [],
+      "typecode": "050121",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056622037",
+      "id": "B0FFFOXXSS",
+      "address": "肖坝路222号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "炸酱面",
+      "name": "兰州牛肉拉面(礼士路店)",
+      "location": "103.732388,29.557465",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "家常菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "40.00",
+        "opentime2": "周一至周日 10:00-21:10",
+        "rating": "3.7",
+        "open_time": "10:00-21:10",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/88b9104be8619a48761a024a9d461c24"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f81a13f7b9bac4bc0e0ccd5e3f183205"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/80f21cc8dab7c1f3a74c5235507aed25"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "15520999118",
+      "id": "B0FFHJ1UNX",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "得荣饭店(嘉州新城生活广场店)",
+      "location": "103.731725,29.556930",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "338",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "45.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.0",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/267970733ceadb8aa9ced43480b166f3"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_100003956_1758169151240_37368803.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_1000039562_ss__1758169151240_41167077.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18628928748",
+      "id": "B0G3JY437F",
+      "address": "肖坝路756号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "脆皮肠,鹌鹑蛋,土豆,鸡尖,藕片,冒菜",
+      "name": "阿郎冒菜肖坝店",
+      "location": "103.731440,29.556781",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "356",
+      "keytag": "冒菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 09:00-21:00",
+        "rating": "3.8",
+        "open_time": "09:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFKQAEQR/comment/content_media_external_file_1000295168_ss__1766207399154_36344743.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1b6ffb50928fe9351e16cd3e97801eb4"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f1aa7ab8d3ddd8e8f44c06335632b727"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13696162239;18981372433",
+      "id": "B0FFKQAEQR",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "冒菜",
+      "name": "犍味冒菜(嘉州新城生活广场店)",
+      "location": "103.731899,29.556634",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "737",
+      "keytag": "火锅鸡",
+      "importance": [],
+      "biz_ext": {
+        "cost": "57.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.4",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/93c6578f57179506bec1aa60308d9b85"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/content_media_external_images_media_100068244_1743585261730_08670219.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/BEA6490D_CA30_48A5_8781_A62772844A3B_L0_001_2000_150_1760060167734_94231299.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17713950895;17713956370",
+      "id": "B0LBL7OEBX",
+      "address": "乐山2耍坝耍码头",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "烤全羊",
+      "name": "山城柴火鸡(乐山耍码头店)",
+      "location": "103.736319,29.554711",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "341",
+      "keytag": "鸡公煲",
+      "importance": [],
+      "biz_ext": {
+        "cost": "18.00",
+        "opentime2": "3月至12月 周一至周日 10:00-22:00",
+        "rating": "4.1",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/51b83a1b4c5634f2fb3bc4c5cb14f055"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1ccffe535d03501ea62c6e9e6cadbb5a"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2df6e2e57b10b6a321bb7d563839d034"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13484958815",
+      "id": "B0FFL7CA09",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "宋记鸡公煲(嘉州新城生活广场店)",
+      "location": "103.731926,29.556780",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "344",
+      "keytag": "纸包鱼",
+      "importance": [],
+      "biz_ext": {
+        "cost": "28.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "3.9",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;特色/地方风味餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/9024caa75bd432e25e54b67606578e8e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/6df378432067e8aab6a17aa48545b147"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d718c99f1fbb69cf3fc39bb7ef82c4e2"
+        }
+      ],
+      "building": [],
+      "typecode": "050118",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056566709",
+      "id": "B0H0JZTOBE",
+      "address": "肖坝路756号嘉州新城生活广场",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "纸包鱼",
+      "name": "风车车纸包鱼(嘉州新城生活广场店)",
+      "location": "103.731693,29.556729",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "353",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "16.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "3.6",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d54ad7451a0ed056b19a96b607ebaba2"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFHE16D5/comment/2e7f4a00d59f230953dce7a23e7a4a7f_2048_2048_80.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/4663135c5035461b63fd3ffb1121904e"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18683369816",
+      "id": "B0FFHE16D5",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "大枣枸杞炖鸡汤,干锅排骨,干锅兔,雪碧听装,排骨,宽粉",
+      "name": "十锅菜(肖坝路理工店)",
+      "location": "103.731690,29.556649",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "354",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "15.00",
+        "opentime2": "周一至周日 08:30-20:00",
+        "rating": "3.7",
+        "open_time": "08:30-20:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/df521e1d771fdda03ac25919f5911897"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/e9fbc41c367ab003a41cceca9b261612"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/905f7afdb99e14bdd562c227fd4ea5f6"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13990695234;15082207833",
+      "id": "B0IRVSR9DU",
+      "address": "肖坝路756号2栋2楼10",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "猪肝",
+      "name": "馋九斗四鲜米线(嘉州新城生活广场店)",
+      "location": "103.731356,29.556639",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "358",
+      "keytag": "火锅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "19.00",
+        "opentime2": "周一至周日 10:00-22:00 2026-02-06至2026-03-05 全天关闭",
+        "rating": "3.9",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/bf43e250a087eb680c9f8c321a3e67af"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "14781427599",
+      "id": "B0L3ZL1D7R",
+      "address": "绿心街道肖坝路756号2幢1楼15号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "单人餐,烤鸭",
+      "name": "小龙门原味火锅冒菜(乐山理工店)",
+      "location": "103.731422,29.556597",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "425",
+      "keytag": "美食街",
+      "importance": [],
+      "biz_ext": {
+        "cost": "15.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.2",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/16072e170694dccbcc2985c8d5d86988"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13488999772",
+      "id": "B0J0MUUST4",
+      "address": "肖坝路222号20栋",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "馋市美食街",
+      "location": "103.735824,29.559290",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFL1JKSU",
+      "distance": "426",
+      "keytag": "烧烤",
+      "importance": [],
+      "biz_ext": {
+        "cost": "43.00",
+        "opentime2": "周一至周日 00:00-02:00,16:00-24:00",
+        "rating": "3.9",
+        "open_time": "00:00-02:00 16:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/88ad157d9ddd1f01f4e582eeb60d1163"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/b6c75fc48cddcd3ce687907541a1eb71"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HU4MHK8V/comment/content_media_external_file_6068_ss__1763998462942_41084781.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13540563488",
+      "id": "B0HU4MHK8V",
+      "address": "肖坝路与礼士路交叉口东80米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "钵钵鸡,藤椒味钵钵鸡,红油钵钵鸡,原油腰子,招牌羊肉串,双人餐,羊肉串",
+      "name": "耀德钵钵鸡烧烤辣卤",
+      "location": "103.732587,29.556110",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "462",
+      "keytag": "焖锅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "65.00",
+        "opentime2": "周一至周日 09:00-24:00",
+        "rating": "4.2",
+        "open_time": "09:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/d4985f9665143ac82f9878dee23ef54d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/3f3564983d3cf8c5970b32b1606a96c8"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2103333",
+      "id": "B0K0R5E3V2",
+      "address": "肖坝路659号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "双人餐",
+      "name": "蟹食客(莱茵水岸大门口)",
+      "location": "103.731996,29.555684",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "549",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "24.00",
+        "opentime2": "周一至周日 08:00-24:00",
+        "rating": "4.1",
+        "open_time": "08:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/0BD3810D_A98D_437D_8B7C_E5E8655868EC_L0_001_1500_200_1766400348973_65276275.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/1F76785F_92A6_4C9A_9589_2D8714210D88_L0_001_1500_200_1766400348999_25933817.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/1DFBAB0E_C36E_4150_B403_38754B681E8E_L0_001_1500_200_1766400348976_99369733.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17726571534",
+      "id": "B0LR7UJQ2Q",
+      "address": "肖坝路699号嘉州水岸",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "石磨豆花",
+      "name": "光头石磨豆花",
+      "location": "103.733825,29.555323",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "599",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "21.00",
+        "opentime2": "周一至周日 10:00-21:00",
+        "rating": "4.0",
+        "open_time": "10:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFFRS5DZ/comment/82ecd8b2-6750-41aa-9f00-54021ae6efc0.png"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/46c7b1b69e40cd889aa948c7cdd6084b"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/035e11e924a0eee3910926b354c894fb"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13198723210;13990604842",
+      "id": "B0FFFRS5DZ",
+      "address": "理工大学东门",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "东门饭店(乐山市中区)",
+      "location": "103.737249,29.557895",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "633",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "62.00",
+        "opentime2": "周一至周日 11:30-20:30",
+        "rating": "4.4",
+        "open_time": "11:30-20:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;四川菜(川菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/477C10B0_5EE4_425C_8558_15760D4443C1_L0_001_1179_84_1769438491885_01112843.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/content_media_external_file_1000004397_ss__1759709579707_81078737.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/content_media_external_file_100000790_1769139102522_63494384.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050102",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0FFL7LZTB",
+      "address": "肖坝路535号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "特色菜",
+      "name": "莱茵饭店",
+      "location": "103.735079,29.555070",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "640",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": [],
+        "opentime2": "周一至周日 06:30-21:00",
+        "rating": "3.8",
+        "open_time": "06:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/650201fe010763284aa418e4fe06647b"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/82fe97162cfacf35c1138ec8d41d889f"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0FFFOJR5R",
+      "address": "肖坝路537号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "地主儿",
+      "location": "103.735294,29.555123",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "645",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": [],
+        "opentime2": [],
+        "rating": "3.4",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/4979df20fd9f8eaeebddb49ace7c6651"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0G3DR3P2G",
+      "address": "沫水路与肖坝路交叉口西南20米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "石磨豆花",
+      "name": "雷石磨石磨豆花",
+      "location": "103.735295,29.555064",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    }
+  ],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:47 - INFO - 请求URL: https://restapi.amap.com/v3/place/around
+2026-02-06 21:09:47 - INFO - 请求参数: {
+  "location": "103.731471,29.559818",
+  "keywords": "餐饮服务|中餐厅",
+  "types": "050100",
+  "city": "511100",
+  "radius": "50000",
+  "sortrule": "weight",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:48 - INFO - 响应状态码: 200
+2026-02-06 21:09:48 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "450",
+  "infocode": "10000",
+  "pois": [
+    {
+      "parent": [],
+      "distance": "3835",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "145.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "4.4",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/46ab389d932608e6f95e1eb5c58d2d00"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/c607100ba6837c39c0edef8a5150ce13"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2ec48a42bbe6ae1a37a96da9b17af070"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-6339888",
+      "id": "B0KB26LHVB",
+      "address": "柏杨西路399号左侧一楼",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "合乐·石见中餐厅",
+      "location": "103.734230,29.594191",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFL4LKEF",
+      "distance": "4659",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "13.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.0",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/6c73780a0a90c675f0dfc3bb04383741"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/150ac294b16ebc1ce10e837f0a99f222"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/d31dad6aa326b85681324728ecf76078"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18048139708",
+      "id": "B0I1UMZ93V",
+      "address": "凤洲路1733号5区1楼17(世豪荟)",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": [],
+      "name": "和悦中餐厅世豪荟店",
+      "location": "103.725302,29.601327",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFFEPX0Z",
+      "distance": "4874",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "90.00",
+        "opentime2": "周一至周日 08:00-21:00",
+        "rating": "4.1",
+        "open_time": "08:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2415888",
+      "id": "B0J1JLNATH",
+      "address": "龙游路东段227号太和盛世大酒店",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "312",
+      "atag": [],
+      "name": "太和盛世大酒店·中餐厅",
+      "location": "103.759554,29.596166",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFIR9X1R",
+      "distance": "5217",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "114.00",
+        "opentime2": "周一至周日 09:00-20:00 2026-02-16至2026-02-18 全天关闭",
+        "rating": "4.1",
+        "open_time": "09:00-20:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/b5a2434d056db0e47bace387ff4808d0"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR35CK4Q/comment/content_media_external_file_100003931_1767938895621_95014064.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR35CK4Q/comment/content_media_external_file_100003931_1767938895620_84019063.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18228326176",
+      "id": "B0LR35CK4Q",
+      "address": "陆游路388号领地·蘭台府",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "临江古镇熟鳝丝,现切吊龙,小炒有机土豆片,野菜糍粑,小炒肉,双人餐",
+      "name": "希尔顿花园酒店-中餐厅",
+      "location": "103.718431,29.605296",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "5872",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "39.00",
+        "opentime2": "10:00-20:00",
+        "rating": "3.7",
+        "open_time": "10:00-20:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFI2Y4FH/comment/content_media_external_file_5012_1769416383424_96319247.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFI2Y4FH/comment/content_media_external_file_100000775_1768797908785_46411813.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f60120ccc04f60b53a9320623a2a90fc"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2415188;15928539272",
+      "id": "B0FFI2Y4FH",
+      "address": "乐青路133号亚马逊新华联旁",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "全家福中餐厅",
+      "location": "103.738460,29.612219",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "5654",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "56.00",
+        "opentime2": [],
+        "rating": "3.1",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/c731cfad3d598b835584a0d0b08ab85d"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": [],
+      "id": "B0K1VKL0F4",
+      "address": "华美达酒店东南门南50米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "品炙中餐厅",
+      "location": "103.743325,29.609558",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "25147",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "227.00",
+        "opentime2": "周一至周日 09:30-22:00",
+        "rating": "4.4",
+        "open_time": "09:30-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;综合酒楼",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/8cb4afbf018a3b451d1e354448826e9a"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/da7dd3683c8b3943d9f5be0078feaa99"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2150240ff9709993b3bc2c650f70e4f7"
+        }
+      ],
+      "building": [],
+      "typecode": "050101",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "峨眉山市",
+      "featured_reviews_remake": [],
+      "tel": "18180336688",
+      "id": "B0JUTY29GR",
+      "address": "山湖路西蓝光假日半岛小区南100米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "峨眉山市又见山中餐厅",
+      "location": "103.472037,29.570490",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "20942",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "62.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "3.8",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0JUGL97MF/comment/content_media_external_images_media_1000005469_ss__1734436674242_75044286.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0JUGL97MF/comment/content_media_external_images_media_1000005470_ss__1734436674242_76700573.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "峨眉山市",
+      "featured_reviews_remake": [],
+      "tel": "0833-5055988;18781331808",
+      "id": "B0JUGL97MF",
+      "address": "龚海路与宝马北街交叉口东北20米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "菠菜",
+      "name": "维也纳国际酒店·和济中餐厅(水晶广场店)",
+      "location": "103.519170,29.595926",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "24239",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "53.00",
+        "opentime2": [],
+        "rating": "4.3",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/cf2567881884e439b942f51f84f36924"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/efb03e73603c3002005514393819604d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/e6c4655504b3e82eca7b4e8a86a58dc4"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "峨眉山市",
+      "featured_reviews_remake": [],
+      "tel": "13981384630",
+      "id": "B0FFFALIDF",
+      "address": "秀湖大道西段61一63",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "老广中餐厅",
+      "location": "103.482549,29.583141",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "4342",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "144.00",
+        "opentime2": "周一至周日 06:00-21:00",
+        "rating": "4.2",
+        "open_time": "06:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/2bce5923172adb2fe252a557f3a7c85e"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/74c349d0dd87e307eac60698f1713ed3"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/31cd48584323f4546e2608e4f5157a96"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2169014;0833-2169015",
+      "id": "B0IKHNB3C4",
+      "address": "柏杨西路888号乐山华邑酒店3楼",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "片皮鸭,脆皮乳鸽,钵钵鸡",
+      "name": "乐山华邑酒店·鲜艳全日制餐厅",
+      "location": "103.727759,29.598697",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFH5Z5EQ",
+      "distance": "22304",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "60.00",
+        "opentime2": "周一至周日 17:00-23:00",
+        "rating": "4.0",
+        "open_time": "17:00-23:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f876bcc0e4c421f354c667e165ebaa6a"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/089c880c31e6b80be244323bf3e9210f"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/6bc86a91d3153d0042632e45c81142b9"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "峨眉山市",
+      "featured_reviews_remake": [],
+      "tel": "15386525123",
+      "id": "B0I04LVN39",
+      "address": "东湖路208号河畔明珠",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": [],
+      "name": "仔姜鲜活馆中餐厅(河畔明珠店)",
+      "location": "103.506263,29.602092",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "26581",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "64.00",
+        "opentime2": [],
+        "rating": "4.1",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "峨眉山市",
+      "featured_reviews_remake": [],
+      "tel": [],
+      "id": "B0KUL1FWFB",
+      "address": "峨眉见山府1期西侧170米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "希尔顿欢朋酒店·花园中餐厅",
+      "location": "103.456961,29.559086",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "特色菜系",
+      "importance": [],
+      "biz_ext": {
+        "cost": "27.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "4.4",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/8e7221fe957161f5a8f09dfe0976456e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/fe3f31812f12f58902e0c129d18ce325"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B03410P84N/comment/content_media_external_file_2099_1765631264769_95676914.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13378348382",
+      "id": "B03410P84N",
+      "address": "肖坝路满庭芳花样年华2-2-1",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "牛肉混排骨香锅,牛肉混排骨干锅,干锅鸭舌,香锅猪蹄,香锅掌中宝,干锅兔,香锅排骨,香锅兔,干锅牛蛙,香锅鱿鱼,干锅肥肠,香锅牛肉,干锅虾,香锅记,香锅虾,素菜,双人餐",
+      "name": "三锅鼎盛(嘉州新城生活广场店)",
+      "location": "103.731973,29.556958",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "423",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "110.00",
+        "opentime2": "周一至周日 11:30-13:30,17:00-21:00",
+        "rating": "4.4",
+        "open_time": "11:30-13:30 17:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/file_media_Photo_23941_IMG_1759377889_23304_IMG_20251002_120309_jpg_ss__1762482031781_69619966.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084470_ss__1760616773903_56863762.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084494_ss__1760616773904_44888923.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2448595",
+      "id": "B0LAFSRQ0O",
+      "address": "肖坝路733号1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "冰川茄子,煎攘豆腐,砂锅炖江团,樟茶鸭方,回锅多宝鱼,游龙鳝段,夫妻肺片,糖蒜连肝肉,桂花松露银芽焗海虾,泰国香米烩螃蟹,鱼腥草渡鲈鱼,新派毛血旺,泉水牛腱,鸡枞拌辣木苗,脆爆胖芽,口味跳跳虾,马蹄饼,生煎牛仔骨,螃蟹,鲈鱼",
+      "name": "聚义餐",
+      "location": "103.729485,29.556432",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "276",
+      "keytag": "牛肉面",
+      "importance": [],
+      "biz_ext": {
+        "cost": "23.00",
+        "opentime2": "周一至周日 09:00-22:00",
+        "rating": "4.0",
+        "open_time": "09:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;清真菜馆",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/query_pic?id=st1c70706a-ddd6-4231-b85f-91ffd4561d53&user=search&operate=original"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/123598cefeb2f61bf3b8b63b5b40ac5f"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/be92d61d9d05311d210dae9c1fe80340"
+        }
+      ],
+      "building": [],
+      "typecode": "050121",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056622037",
+      "id": "B0FFFOXXSS",
+      "address": "肖坝路222号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "炸酱面",
+      "name": "兰州牛肉拉面(礼士路店)",
+      "location": "103.732388,29.557465",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "家常菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "40.00",
+        "opentime2": "周一至周日 10:00-21:10",
+        "rating": "3.7",
+        "open_time": "10:00-21:10",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/88b9104be8619a48761a024a9d461c24"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f81a13f7b9bac4bc0e0ccd5e3f183205"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/80f21cc8dab7c1f3a74c5235507aed25"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "15520999118",
+      "id": "B0FFHJ1UNX",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "得荣饭店(嘉州新城生活广场店)",
+      "location": "103.731725,29.556930",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "338",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "45.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.0",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/267970733ceadb8aa9ced43480b166f3"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_100003956_1758169151240_37368803.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_1000039562_ss__1758169151240_41167077.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18628928748",
+      "id": "B0G3JY437F",
+      "address": "肖坝路756号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "脆皮肠,鹌鹑蛋,土豆,鸡尖,藕片,冒菜",
+      "name": "阿郎冒菜肖坝店",
+      "location": "103.731440,29.556781",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "356",
+      "keytag": "冒菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 09:00-21:00",
+        "rating": "3.8",
+        "open_time": "09:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFKQAEQR/comment/content_media_external_file_1000295168_ss__1766207399154_36344743.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1b6ffb50928fe9351e16cd3e97801eb4"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f1aa7ab8d3ddd8e8f44c06335632b727"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13696162239;18981372433",
+      "id": "B0FFKQAEQR",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "冒菜",
+      "name": "犍味冒菜(嘉州新城生活广场店)",
+      "location": "103.731899,29.556634",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "737",
+      "keytag": "火锅鸡",
+      "importance": [],
+      "biz_ext": {
+        "cost": "57.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.4",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/93c6578f57179506bec1aa60308d9b85"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/content_media_external_images_media_100068244_1743585261730_08670219.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/BEA6490D_CA30_48A5_8781_A62772844A3B_L0_001_2000_150_1760060167734_94231299.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17713950895;17713956370",
+      "id": "B0LBL7OEBX",
+      "address": "乐山2耍坝耍码头",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "烤全羊",
+      "name": "山城柴火鸡(乐山耍码头店)",
+      "location": "103.736319,29.554711",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "341",
+      "keytag": "鸡公煲",
+      "importance": [],
+      "biz_ext": {
+        "cost": "18.00",
+        "opentime2": "3月至12月 周一至周日 10:00-22:00",
+        "rating": "4.1",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/51b83a1b4c5634f2fb3bc4c5cb14f055"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1ccffe535d03501ea62c6e9e6cadbb5a"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2df6e2e57b10b6a321bb7d563839d034"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13484958815",
+      "id": "B0FFL7CA09",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "宋记鸡公煲(嘉州新城生活广场店)",
+      "location": "103.731926,29.556780",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    }
+  ],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:48 - INFO - 请求URL: https://restapi.amap.com/v3/place/around
+2026-02-06 21:09:48 - INFO - 请求参数: {
+  "location": "103.731471,29.559818",
+  "keywords": "餐饮服务|中餐厅",
+  "types": "050100",
+  "city": "？？？？",
+  "radius": "1000",
+  "sortrule": "weight",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:48 - INFO - 响应状态码: 200
+2026-02-06 21:09:48 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "97",
+  "infocode": "10000",
+  "pois": [
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "特色菜系",
+      "importance": [],
+      "biz_ext": {
+        "cost": "27.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "4.4",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/8e7221fe957161f5a8f09dfe0976456e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/fe3f31812f12f58902e0c129d18ce325"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B03410P84N/comment/content_media_external_file_2099_1765631264769_95676914.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13378348382",
+      "id": "B03410P84N",
+      "address": "肖坝路满庭芳花样年华2-2-1",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "牛肉混排骨香锅,牛肉混排骨干锅,干锅鸭舌,香锅猪蹄,香锅掌中宝,干锅兔,香锅排骨,香锅兔,干锅牛蛙,香锅鱿鱼,干锅肥肠,香锅牛肉,干锅虾,香锅记,香锅虾,素菜,双人餐",
+      "name": "三锅鼎盛(嘉州新城生活广场店)",
+      "location": "103.731973,29.556958",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "423",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "110.00",
+        "opentime2": "周一至周日 11:30-13:30,17:00-21:00",
+        "rating": "4.4",
+        "open_time": "11:30-13:30 17:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/file_media_Photo_23941_IMG_1759377889_23304_IMG_20251002_120309_jpg_ss__1762482031781_69619966.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084470_ss__1760616773903_56863762.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084494_ss__1760616773904_44888923.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2448595",
+      "id": "B0LAFSRQ0O",
+      "address": "肖坝路733号1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "冰川茄子,煎攘豆腐,砂锅炖江团,樟茶鸭方,回锅多宝鱼,游龙鳝段,夫妻肺片,糖蒜连肝肉,桂花松露银芽焗海虾,泰国香米烩螃蟹,鱼腥草渡鲈鱼,新派毛血旺,泉水牛腱,鸡枞拌辣木苗,脆爆胖芽,口味跳跳虾,马蹄饼,生煎牛仔骨,螃蟹,鲈鱼",
+      "name": "聚义餐",
+      "location": "103.729485,29.556432",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "276",
+      "keytag": "牛肉面",
+      "importance": [],
+      "biz_ext": {
+        "cost": "23.00",
+        "opentime2": "周一至周日 09:00-22:00",
+        "rating": "4.0",
+        "open_time": "09:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;清真菜馆",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/query_pic?id=st1c70706a-ddd6-4231-b85f-91ffd4561d53&user=search&operate=original"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/123598cefeb2f61bf3b8b63b5b40ac5f"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/be92d61d9d05311d210dae9c1fe80340"
+        }
+      ],
+      "building": [],
+      "typecode": "050121",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056622037",
+      "id": "B0FFFOXXSS",
+      "address": "肖坝路222号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "炸酱面",
+      "name": "兰州牛肉拉面(礼士路店)",
+      "location": "103.732388,29.557465",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "家常菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "40.00",
+        "opentime2": "周一至周日 10:00-21:10",
+        "rating": "3.7",
+        "open_time": "10:00-21:10",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/88b9104be8619a48761a024a9d461c24"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f81a13f7b9bac4bc0e0ccd5e3f183205"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/80f21cc8dab7c1f3a74c5235507aed25"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "15520999118",
+      "id": "B0FFHJ1UNX",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "得荣饭店(嘉州新城生活广场店)",
+      "location": "103.731725,29.556930",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "338",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "45.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.0",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/267970733ceadb8aa9ced43480b166f3"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_100003956_1758169151240_37368803.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_1000039562_ss__1758169151240_41167077.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18628928748",
+      "id": "B0G3JY437F",
+      "address": "肖坝路756号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "脆皮肠,鹌鹑蛋,土豆,鸡尖,藕片,冒菜",
+      "name": "阿郎冒菜肖坝店",
+      "location": "103.731440,29.556781",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "356",
+      "keytag": "冒菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 09:00-21:00",
+        "rating": "3.8",
+        "open_time": "09:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFKQAEQR/comment/content_media_external_file_1000295168_ss__1766207399154_36344743.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1b6ffb50928fe9351e16cd3e97801eb4"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f1aa7ab8d3ddd8e8f44c06335632b727"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13696162239;18981372433",
+      "id": "B0FFKQAEQR",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "冒菜",
+      "name": "犍味冒菜(嘉州新城生活广场店)",
+      "location": "103.731899,29.556634",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "737",
+      "keytag": "火锅鸡",
+      "importance": [],
+      "biz_ext": {
+        "cost": "57.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.4",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/93c6578f57179506bec1aa60308d9b85"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/content_media_external_images_media_100068244_1743585261730_08670219.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/BEA6490D_CA30_48A5_8781_A62772844A3B_L0_001_2000_150_1760060167734_94231299.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17713950895;17713956370",
+      "id": "B0LBL7OEBX",
+      "address": "乐山2耍坝耍码头",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "烤全羊",
+      "name": "山城柴火鸡(乐山耍码头店)",
+      "location": "103.736319,29.554711",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "341",
+      "keytag": "鸡公煲",
+      "importance": [],
+      "biz_ext": {
+        "cost": "18.00",
+        "opentime2": "3月至12月 周一至周日 10:00-22:00",
+        "rating": "4.1",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/51b83a1b4c5634f2fb3bc4c5cb14f055"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1ccffe535d03501ea62c6e9e6cadbb5a"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2df6e2e57b10b6a321bb7d563839d034"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13484958815",
+      "id": "B0FFL7CA09",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "宋记鸡公煲(嘉州新城生活广场店)",
+      "location": "103.731926,29.556780",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "344",
+      "keytag": "纸包鱼",
+      "importance": [],
+      "biz_ext": {
+        "cost": "28.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "3.9",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;特色/地方风味餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/9024caa75bd432e25e54b67606578e8e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/6df378432067e8aab6a17aa48545b147"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d718c99f1fbb69cf3fc39bb7ef82c4e2"
+        }
+      ],
+      "building": [],
+      "typecode": "050118",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056566709",
+      "id": "B0H0JZTOBE",
+      "address": "肖坝路756号嘉州新城生活广场",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "纸包鱼",
+      "name": "风车车纸包鱼(嘉州新城生活广场店)",
+      "location": "103.731693,29.556729",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "353",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "16.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "3.6",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d54ad7451a0ed056b19a96b607ebaba2"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFHE16D5/comment/2e7f4a00d59f230953dce7a23e7a4a7f_2048_2048_80.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/4663135c5035461b63fd3ffb1121904e"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18683369816",
+      "id": "B0FFHE16D5",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "大枣枸杞炖鸡汤,干锅排骨,干锅兔,雪碧听装,排骨,宽粉",
+      "name": "十锅菜(肖坝路理工店)",
+      "location": "103.731690,29.556649",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "354",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "15.00",
+        "opentime2": "周一至周日 08:30-20:00",
+        "rating": "3.7",
+        "open_time": "08:30-20:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/df521e1d771fdda03ac25919f5911897"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/e9fbc41c367ab003a41cceca9b261612"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/905f7afdb99e14bdd562c227fd4ea5f6"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13990695234;15082207833",
+      "id": "B0IRVSR9DU",
+      "address": "肖坝路756号2栋2楼10",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "猪肝",
+      "name": "馋九斗四鲜米线(嘉州新城生活广场店)",
+      "location": "103.731356,29.556639",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "358",
+      "keytag": "火锅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "19.00",
+        "opentime2": "周一至周日 10:00-22:00 2026-02-06至2026-03-05 全天关闭",
+        "rating": "3.9",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/bf43e250a087eb680c9f8c321a3e67af"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "14781427599",
+      "id": "B0L3ZL1D7R",
+      "address": "绿心街道肖坝路756号2幢1楼15号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "单人餐,烤鸭",
+      "name": "小龙门原味火锅冒菜(乐山理工店)",
+      "location": "103.731422,29.556597",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "425",
+      "keytag": "美食街",
+      "importance": [],
+      "biz_ext": {
+        "cost": "15.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.2",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/16072e170694dccbcc2985c8d5d86988"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13488999772",
+      "id": "B0J0MUUST4",
+      "address": "肖坝路222号20栋",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "馋市美食街",
+      "location": "103.735824,29.559290",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFL1JKSU",
+      "distance": "426",
+      "keytag": "烧烤",
+      "importance": [],
+      "biz_ext": {
+        "cost": "43.00",
+        "opentime2": "周一至周日 00:00-02:00,16:00-24:00",
+        "rating": "3.9",
+        "open_time": "00:00-02:00 16:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/88ad157d9ddd1f01f4e582eeb60d1163"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/b6c75fc48cddcd3ce687907541a1eb71"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HU4MHK8V/comment/content_media_external_file_6068_ss__1763998462942_41084781.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13540563488",
+      "id": "B0HU4MHK8V",
+      "address": "肖坝路与礼士路交叉口东80米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "钵钵鸡,藤椒味钵钵鸡,红油钵钵鸡,原油腰子,招牌羊肉串,双人餐,羊肉串",
+      "name": "耀德钵钵鸡烧烤辣卤",
+      "location": "103.732587,29.556110",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "462",
+      "keytag": "焖锅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "65.00",
+        "opentime2": "周一至周日 09:00-24:00",
+        "rating": "4.2",
+        "open_time": "09:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/d4985f9665143ac82f9878dee23ef54d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/3f3564983d3cf8c5970b32b1606a96c8"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2103333",
+      "id": "B0K0R5E3V2",
+      "address": "肖坝路659号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "双人餐",
+      "name": "蟹食客(莱茵水岸大门口)",
+      "location": "103.731996,29.555684",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "549",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "24.00",
+        "opentime2": "周一至周日 08:00-24:00",
+        "rating": "4.1",
+        "open_time": "08:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/0BD3810D_A98D_437D_8B7C_E5E8655868EC_L0_001_1500_200_1766400348973_65276275.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/1F76785F_92A6_4C9A_9589_2D8714210D88_L0_001_1500_200_1766400348999_25933817.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/1DFBAB0E_C36E_4150_B403_38754B681E8E_L0_001_1500_200_1766400348976_99369733.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17726571534",
+      "id": "B0LR7UJQ2Q",
+      "address": "肖坝路699号嘉州水岸",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "石磨豆花",
+      "name": "光头石磨豆花",
+      "location": "103.733825,29.555323",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "599",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "21.00",
+        "opentime2": "周一至周日 10:00-21:00",
+        "rating": "4.0",
+        "open_time": "10:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFFRS5DZ/comment/82ecd8b2-6750-41aa-9f00-54021ae6efc0.png"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/46c7b1b69e40cd889aa948c7cdd6084b"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/035e11e924a0eee3910926b354c894fb"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13198723210;13990604842",
+      "id": "B0FFFRS5DZ",
+      "address": "理工大学东门",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "东门饭店(乐山市中区)",
+      "location": "103.737249,29.557895",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "633",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "62.00",
+        "opentime2": "周一至周日 11:30-20:30",
+        "rating": "4.4",
+        "open_time": "11:30-20:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;四川菜(川菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/477C10B0_5EE4_425C_8558_15760D4443C1_L0_001_1179_84_1769438491885_01112843.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/content_media_external_file_1000004397_ss__1759709579707_81078737.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/content_media_external_file_100000790_1769139102522_63494384.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050102",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0FFL7LZTB",
+      "address": "肖坝路535号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "特色菜",
+      "name": "莱茵饭店",
+      "location": "103.735079,29.555070",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "640",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": [],
+        "opentime2": "周一至周日 06:30-21:00",
+        "rating": "3.8",
+        "open_time": "06:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/650201fe010763284aa418e4fe06647b"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/82fe97162cfacf35c1138ec8d41d889f"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0FFFOJR5R",
+      "address": "肖坝路537号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "地主儿",
+      "location": "103.735294,29.555123",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "645",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": [],
+        "opentime2": [],
+        "rating": "3.4",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/4979df20fd9f8eaeebddb49ace7c6651"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0G3DR3P2G",
+      "address": "沫水路与肖坝路交叉口西南20米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "石磨豆花",
+      "name": "雷石磨石磨豆花",
+      "location": "103.735295,29.555064",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    }
+  ],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:48 - INFO - 请求URL: https://restapi.amap.com/v3/place/around
+2026-02-06 21:09:48 - INFO - 请求参数: {
+  "location": "103.731471,29.559818",
+  "keywords": "餐饮服务|中餐厅",
+  "types": "050100",
+  "city": "***&**",
+  "radius": "1000",
+  "sortrule": "weight",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:48 - INFO - 响应状态码: 200
+2026-02-06 21:09:48 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "97",
+  "infocode": "10000",
+  "pois": [
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "特色菜系",
+      "importance": [],
+      "biz_ext": {
+        "cost": "27.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "4.4",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/8e7221fe957161f5a8f09dfe0976456e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/fe3f31812f12f58902e0c129d18ce325"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B03410P84N/comment/content_media_external_file_2099_1765631264769_95676914.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13378348382",
+      "id": "B03410P84N",
+      "address": "肖坝路满庭芳花样年华2-2-1",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "牛肉混排骨香锅,牛肉混排骨干锅,干锅鸭舌,香锅猪蹄,香锅掌中宝,干锅兔,香锅排骨,香锅兔,干锅牛蛙,香锅鱿鱼,干锅肥肠,香锅牛肉,干锅虾,香锅记,香锅虾,素菜,双人餐",
+      "name": "三锅鼎盛(嘉州新城生活广场店)",
+      "location": "103.731973,29.556958",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "423",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "110.00",
+        "opentime2": "周一至周日 11:30-13:30,17:00-21:00",
+        "rating": "4.4",
+        "open_time": "11:30-13:30 17:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/file_media_Photo_23941_IMG_1759377889_23304_IMG_20251002_120309_jpg_ss__1762482031781_69619966.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084470_ss__1760616773903_56863762.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084494_ss__1760616773904_44888923.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2448595",
+      "id": "B0LAFSRQ0O",
+      "address": "肖坝路733号1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "冰川茄子,煎攘豆腐,砂锅炖江团,樟茶鸭方,回锅多宝鱼,游龙鳝段,夫妻肺片,糖蒜连肝肉,桂花松露银芽焗海虾,泰国香米烩螃蟹,鱼腥草渡鲈鱼,新派毛血旺,泉水牛腱,鸡枞拌辣木苗,脆爆胖芽,口味跳跳虾,马蹄饼,生煎牛仔骨,螃蟹,鲈鱼",
+      "name": "聚义餐",
+      "location": "103.729485,29.556432",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "276",
+      "keytag": "牛肉面",
+      "importance": [],
+      "biz_ext": {
+        "cost": "23.00",
+        "opentime2": "周一至周日 09:00-22:00",
+        "rating": "4.0",
+        "open_time": "09:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;清真菜馆",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/query_pic?id=st1c70706a-ddd6-4231-b85f-91ffd4561d53&user=search&operate=original"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/123598cefeb2f61bf3b8b63b5b40ac5f"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/be92d61d9d05311d210dae9c1fe80340"
+        }
+      ],
+      "building": [],
+      "typecode": "050121",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056622037",
+      "id": "B0FFFOXXSS",
+      "address": "肖坝路222号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "炸酱面",
+      "name": "兰州牛肉拉面(礼士路店)",
+      "location": "103.732388,29.557465",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "家常菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "40.00",
+        "opentime2": "周一至周日 10:00-21:10",
+        "rating": "3.7",
+        "open_time": "10:00-21:10",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/88b9104be8619a48761a024a9d461c24"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f81a13f7b9bac4bc0e0ccd5e3f183205"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/80f21cc8dab7c1f3a74c5235507aed25"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "15520999118",
+      "id": "B0FFHJ1UNX",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "得荣饭店(嘉州新城生活广场店)",
+      "location": "103.731725,29.556930",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "338",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "45.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.0",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/267970733ceadb8aa9ced43480b166f3"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_100003956_1758169151240_37368803.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_1000039562_ss__1758169151240_41167077.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18628928748",
+      "id": "B0G3JY437F",
+      "address": "肖坝路756号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "脆皮肠,鹌鹑蛋,土豆,鸡尖,藕片,冒菜",
+      "name": "阿郎冒菜肖坝店",
+      "location": "103.731440,29.556781",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "356",
+      "keytag": "冒菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 09:00-21:00",
+        "rating": "3.8",
+        "open_time": "09:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFKQAEQR/comment/content_media_external_file_1000295168_ss__1766207399154_36344743.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1b6ffb50928fe9351e16cd3e97801eb4"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f1aa7ab8d3ddd8e8f44c06335632b727"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13696162239;18981372433",
+      "id": "B0FFKQAEQR",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "冒菜",
+      "name": "犍味冒菜(嘉州新城生活广场店)",
+      "location": "103.731899,29.556634",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "737",
+      "keytag": "火锅鸡",
+      "importance": [],
+      "biz_ext": {
+        "cost": "57.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.4",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/93c6578f57179506bec1aa60308d9b85"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/content_media_external_images_media_100068244_1743585261730_08670219.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/BEA6490D_CA30_48A5_8781_A62772844A3B_L0_001_2000_150_1760060167734_94231299.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17713950895;17713956370",
+      "id": "B0LBL7OEBX",
+      "address": "乐山2耍坝耍码头",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "烤全羊",
+      "name": "山城柴火鸡(乐山耍码头店)",
+      "location": "103.736319,29.554711",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "341",
+      "keytag": "鸡公煲",
+      "importance": [],
+      "biz_ext": {
+        "cost": "18.00",
+        "opentime2": "3月至12月 周一至周日 10:00-22:00",
+        "rating": "4.1",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/51b83a1b4c5634f2fb3bc4c5cb14f055"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1ccffe535d03501ea62c6e9e6cadbb5a"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2df6e2e57b10b6a321bb7d563839d034"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13484958815",
+      "id": "B0FFL7CA09",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "宋记鸡公煲(嘉州新城生活广场店)",
+      "location": "103.731926,29.556780",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "344",
+      "keytag": "纸包鱼",
+      "importance": [],
+      "biz_ext": {
+        "cost": "28.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "3.9",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;特色/地方风味餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/9024caa75bd432e25e54b67606578e8e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/6df378432067e8aab6a17aa48545b147"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d718c99f1fbb69cf3fc39bb7ef82c4e2"
+        }
+      ],
+      "building": [],
+      "typecode": "050118",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056566709",
+      "id": "B0H0JZTOBE",
+      "address": "肖坝路756号嘉州新城生活广场",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "纸包鱼",
+      "name": "风车车纸包鱼(嘉州新城生活广场店)",
+      "location": "103.731693,29.556729",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "353",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "16.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "3.6",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d54ad7451a0ed056b19a96b607ebaba2"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFHE16D5/comment/2e7f4a00d59f230953dce7a23e7a4a7f_2048_2048_80.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/4663135c5035461b63fd3ffb1121904e"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18683369816",
+      "id": "B0FFHE16D5",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "大枣枸杞炖鸡汤,干锅排骨,干锅兔,雪碧听装,排骨,宽粉",
+      "name": "十锅菜(肖坝路理工店)",
+      "location": "103.731690,29.556649",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "354",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "15.00",
+        "opentime2": "周一至周日 08:30-20:00",
+        "rating": "3.7",
+        "open_time": "08:30-20:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/df521e1d771fdda03ac25919f5911897"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/e9fbc41c367ab003a41cceca9b261612"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/905f7afdb99e14bdd562c227fd4ea5f6"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13990695234;15082207833",
+      "id": "B0IRVSR9DU",
+      "address": "肖坝路756号2栋2楼10",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "猪肝",
+      "name": "馋九斗四鲜米线(嘉州新城生活广场店)",
+      "location": "103.731356,29.556639",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "358",
+      "keytag": "火锅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "19.00",
+        "opentime2": "周一至周日 10:00-22:00 2026-02-06至2026-03-05 全天关闭",
+        "rating": "3.9",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/bf43e250a087eb680c9f8c321a3e67af"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "14781427599",
+      "id": "B0L3ZL1D7R",
+      "address": "绿心街道肖坝路756号2幢1楼15号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "单人餐,烤鸭",
+      "name": "小龙门原味火锅冒菜(乐山理工店)",
+      "location": "103.731422,29.556597",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "425",
+      "keytag": "美食街",
+      "importance": [],
+      "biz_ext": {
+        "cost": "15.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.2",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/16072e170694dccbcc2985c8d5d86988"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13488999772",
+      "id": "B0J0MUUST4",
+      "address": "肖坝路222号20栋",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "馋市美食街",
+      "location": "103.735824,29.559290",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFL1JKSU",
+      "distance": "426",
+      "keytag": "烧烤",
+      "importance": [],
+      "biz_ext": {
+        "cost": "43.00",
+        "opentime2": "周一至周日 00:00-02:00,16:00-24:00",
+        "rating": "3.9",
+        "open_time": "00:00-02:00 16:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/88ad157d9ddd1f01f4e582eeb60d1163"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/b6c75fc48cddcd3ce687907541a1eb71"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HU4MHK8V/comment/content_media_external_file_6068_ss__1763998462942_41084781.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13540563488",
+      "id": "B0HU4MHK8V",
+      "address": "肖坝路与礼士路交叉口东80米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "钵钵鸡,藤椒味钵钵鸡,红油钵钵鸡,原油腰子,招牌羊肉串,双人餐,羊肉串",
+      "name": "耀德钵钵鸡烧烤辣卤",
+      "location": "103.732587,29.556110",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "462",
+      "keytag": "焖锅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "65.00",
+        "opentime2": "周一至周日 09:00-24:00",
+        "rating": "4.2",
+        "open_time": "09:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/d4985f9665143ac82f9878dee23ef54d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/3f3564983d3cf8c5970b32b1606a96c8"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2103333",
+      "id": "B0K0R5E3V2",
+      "address": "肖坝路659号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "双人餐",
+      "name": "蟹食客(莱茵水岸大门口)",
+      "location": "103.731996,29.555684",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "549",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "24.00",
+        "opentime2": "周一至周日 08:00-24:00",
+        "rating": "4.1",
+        "open_time": "08:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/0BD3810D_A98D_437D_8B7C_E5E8655868EC_L0_001_1500_200_1766400348973_65276275.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/1F76785F_92A6_4C9A_9589_2D8714210D88_L0_001_1500_200_1766400348999_25933817.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/1DFBAB0E_C36E_4150_B403_38754B681E8E_L0_001_1500_200_1766400348976_99369733.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17726571534",
+      "id": "B0LR7UJQ2Q",
+      "address": "肖坝路699号嘉州水岸",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "石磨豆花",
+      "name": "光头石磨豆花",
+      "location": "103.733825,29.555323",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "599",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "21.00",
+        "opentime2": "周一至周日 10:00-21:00",
+        "rating": "4.0",
+        "open_time": "10:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFFRS5DZ/comment/82ecd8b2-6750-41aa-9f00-54021ae6efc0.png"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/46c7b1b69e40cd889aa948c7cdd6084b"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/035e11e924a0eee3910926b354c894fb"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13198723210;13990604842",
+      "id": "B0FFFRS5DZ",
+      "address": "理工大学东门",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "东门饭店(乐山市中区)",
+      "location": "103.737249,29.557895",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "633",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "62.00",
+        "opentime2": "周一至周日 11:30-20:30",
+        "rating": "4.4",
+        "open_time": "11:30-20:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;四川菜(川菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/477C10B0_5EE4_425C_8558_15760D4443C1_L0_001_1179_84_1769438491885_01112843.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/content_media_external_file_1000004397_ss__1759709579707_81078737.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFL7LZTB/comment/content_media_external_file_100000790_1769139102522_63494384.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050102",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0FFL7LZTB",
+      "address": "肖坝路535号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "特色菜",
+      "name": "莱茵饭店",
+      "location": "103.735079,29.555070",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "640",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": [],
+        "opentime2": "周一至周日 06:30-21:00",
+        "rating": "3.8",
+        "open_time": "06:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/650201fe010763284aa418e4fe06647b"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/82fe97162cfacf35c1138ec8d41d889f"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0FFFOJR5R",
+      "address": "肖坝路537号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "地主儿",
+      "location": "103.735294,29.555123",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "645",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": [],
+        "opentime2": [],
+        "rating": "3.4",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/4979df20fd9f8eaeebddb49ace7c6651"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2096677",
+      "id": "B0G3DR3P2G",
+      "address": "沫水路与肖坝路交叉口西南20米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "石磨豆花",
+      "name": "雷石磨石磨豆花",
+      "location": "103.735295,29.555064",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    }
+  ],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:48 - INFO - 请求URL: https://restapi.amap.com/v3/place/around
+2026-02-06 21:09:48 - INFO - 请求参数: {
+  "location": "103.731471,29.559818",
+  "keywords": "餐饮服务|中餐厅",
+  "types": "050100",
+  "city": "511100",
+  "radius": "@@@@@",
+  "sortrule": "weight",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:49 - INFO - 响应状态码: 200
+2026-02-06 21:09:49 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "450",
+  "infocode": "10000",
+  "pois": [
+    {
+      "parent": [],
+      "distance": "3835",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "145.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "4.4",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/46ab389d932608e6f95e1eb5c58d2d00"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/c607100ba6837c39c0edef8a5150ce13"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2ec48a42bbe6ae1a37a96da9b17af070"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-6339888",
+      "id": "B0KB26LHVB",
+      "address": "柏杨西路399号左侧一楼",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "合乐·石见中餐厅",
+      "location": "103.734230,29.594191",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFL4LKEF",
+      "distance": "4659",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "13.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.0",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/6c73780a0a90c675f0dfc3bb04383741"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/150ac294b16ebc1ce10e837f0a99f222"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/d31dad6aa326b85681324728ecf76078"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18048139708",
+      "id": "B0I1UMZ93V",
+      "address": "凤洲路1733号5区1楼17(世豪荟)",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": [],
+      "name": "和悦中餐厅世豪荟店",
+      "location": "103.725302,29.601327",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFFEPX0Z",
+      "distance": "4874",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "90.00",
+        "opentime2": "周一至周日 08:00-21:00",
+        "rating": "4.1",
+        "open_time": "08:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2415888",
+      "id": "B0J1JLNATH",
+      "address": "龙游路东段227号太和盛世大酒店",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "312",
+      "atag": [],
+      "name": "太和盛世大酒店·中餐厅",
+      "location": "103.759554,29.596166",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "4342",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "144.00",
+        "opentime2": "周一至周日 06:00-21:00",
+        "rating": "4.2",
+        "open_time": "06:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/2bce5923172adb2fe252a557f3a7c85e"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/74c349d0dd87e307eac60698f1713ed3"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/31cd48584323f4546e2608e4f5157a96"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2169014;0833-2169015",
+      "id": "B0IKHNB3C4",
+      "address": "柏杨西路888号乐山华邑酒店3楼",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "片皮鸭,脆皮乳鸽,钵钵鸡",
+      "name": "乐山华邑酒店·鲜艳全日制餐厅",
+      "location": "103.727759,29.598697",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "特色菜系",
+      "importance": [],
+      "biz_ext": {
+        "cost": "27.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "4.4",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/8e7221fe957161f5a8f09dfe0976456e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/fe3f31812f12f58902e0c129d18ce325"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B03410P84N/comment/content_media_external_file_2099_1765631264769_95676914.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13378348382",
+      "id": "B03410P84N",
+      "address": "肖坝路满庭芳花样年华2-2-1",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "牛肉混排骨香锅,牛肉混排骨干锅,干锅鸭舌,香锅猪蹄,香锅掌中宝,干锅兔,香锅排骨,香锅兔,干锅牛蛙,香锅鱿鱼,干锅肥肠,香锅牛肉,干锅虾,香锅记,香锅虾,素菜,双人餐",
+      "name": "三锅鼎盛(嘉州新城生活广场店)",
+      "location": "103.731973,29.556958",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "423",
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "110.00",
+        "opentime2": "周一至周日 11:30-13:30,17:00-21:00",
+        "rating": "4.4",
+        "open_time": "11:30-13:30 17:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/file_media_Photo_23941_IMG_1759377889_23304_IMG_20251002_120309_jpg_ss__1762482031781_69619966.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084470_ss__1760616773903_56863762.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAFSRQ0O/comment/content_media_external_images_media_1000084494_ss__1760616773904_44888923.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2448595",
+      "id": "B0LAFSRQ0O",
+      "address": "肖坝路733号1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "冰川茄子,煎攘豆腐,砂锅炖江团,樟茶鸭方,回锅多宝鱼,游龙鳝段,夫妻肺片,糖蒜连肝肉,桂花松露银芽焗海虾,泰国香米烩螃蟹,鱼腥草渡鲈鱼,新派毛血旺,泉水牛腱,鸡枞拌辣木苗,脆爆胖芽,口味跳跳虾,马蹄饼,生煎牛仔骨,螃蟹,鲈鱼",
+      "name": "聚义餐",
+      "location": "103.729485,29.556432",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "276",
+      "keytag": "牛肉面",
+      "importance": [],
+      "biz_ext": {
+        "cost": "23.00",
+        "opentime2": "周一至周日 09:00-22:00",
+        "rating": "4.0",
+        "open_time": "09:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;清真菜馆",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/query_pic?id=st1c70706a-ddd6-4231-b85f-91ffd4561d53&user=search&operate=original"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/123598cefeb2f61bf3b8b63b5b40ac5f"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/be92d61d9d05311d210dae9c1fe80340"
+        }
+      ],
+      "building": [],
+      "typecode": "050121",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056622037",
+      "id": "B0FFFOXXSS",
+      "address": "肖坝路222号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "炸酱面",
+      "name": "兰州牛肉拉面(礼士路店)",
+      "location": "103.732388,29.557465",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "322",
+      "keytag": "家常菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "40.00",
+        "opentime2": "周一至周日 10:00-21:10",
+        "rating": "3.7",
+        "open_time": "10:00-21:10",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/88b9104be8619a48761a024a9d461c24"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f81a13f7b9bac4bc0e0ccd5e3f183205"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/80f21cc8dab7c1f3a74c5235507aed25"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "15520999118",
+      "id": "B0FFHJ1UNX",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "得荣饭店(嘉州新城生活广场店)",
+      "location": "103.731725,29.556930",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "338",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "45.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.0",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/267970733ceadb8aa9ced43480b166f3"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_100003956_1758169151240_37368803.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G3JY437F/comment/content_media_external_file_1000039562_ss__1758169151240_41167077.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18628928748",
+      "id": "B0G3JY437F",
+      "address": "肖坝路756号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "脆皮肠,鹌鹑蛋,土豆,鸡尖,藕片,冒菜",
+      "name": "阿郎冒菜肖坝店",
+      "location": "103.731440,29.556781",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "356",
+      "keytag": "冒菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 09:00-21:00",
+        "rating": "3.8",
+        "open_time": "09:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFKQAEQR/comment/content_media_external_file_1000295168_ss__1766207399154_36344743.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1b6ffb50928fe9351e16cd3e97801eb4"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/f1aa7ab8d3ddd8e8f44c06335632b727"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13696162239;18981372433",
+      "id": "B0FFKQAEQR",
+      "address": "肖坝路756号嘉州新城生活广场F1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "冒菜",
+      "name": "犍味冒菜(嘉州新城生活广场店)",
+      "location": "103.731899,29.556634",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "737",
+      "keytag": "火锅鸡",
+      "importance": [],
+      "biz_ext": {
+        "cost": "57.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.4",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/93c6578f57179506bec1aa60308d9b85"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/content_media_external_images_media_100068244_1743585261730_08670219.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LBL7OEBX/comment/BEA6490D_CA30_48A5_8781_A62772844A3B_L0_001_2000_150_1760060167734_94231299.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17713950895;17713956370",
+      "id": "B0LBL7OEBX",
+      "address": "乐山2耍坝耍码头",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": "烤全羊",
+      "name": "山城柴火鸡(乐山耍码头店)",
+      "location": "103.736319,29.554711",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "341",
+      "keytag": "鸡公煲",
+      "importance": [],
+      "biz_ext": {
+        "cost": "18.00",
+        "opentime2": "3月至12月 周一至周日 10:00-22:00",
+        "rating": "4.1",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/51b83a1b4c5634f2fb3bc4c5cb14f055"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1ccffe535d03501ea62c6e9e6cadbb5a"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2df6e2e57b10b6a321bb7d563839d034"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13484958815",
+      "id": "B0FFL7CA09",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "宋记鸡公煲(嘉州新城生活广场店)",
+      "location": "103.731926,29.556780",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "344",
+      "keytag": "纸包鱼",
+      "importance": [],
+      "biz_ext": {
+        "cost": "28.00",
+        "opentime2": "周一至周日 09:30-21:00",
+        "rating": "3.9",
+        "open_time": "09:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;特色/地方风味餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/9024caa75bd432e25e54b67606578e8e"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/6df378432067e8aab6a17aa48545b147"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d718c99f1fbb69cf3fc39bb7ef82c4e2"
+        }
+      ],
+      "building": [],
+      "typecode": "050118",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13056566709",
+      "id": "B0H0JZTOBE",
+      "address": "肖坝路756号嘉州新城生活广场",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "纸包鱼",
+      "name": "风车车纸包鱼(嘉州新城生活广场店)",
+      "location": "103.731693,29.556729",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "353",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "16.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "3.6",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d54ad7451a0ed056b19a96b607ebaba2"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFHE16D5/comment/2e7f4a00d59f230953dce7a23e7a4a7f_2048_2048_80.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/4663135c5035461b63fd3ffb1121904e"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "18683369816",
+      "id": "B0FFHE16D5",
+      "address": "肖坝路756号嘉州新城生活广场F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "大枣枸杞炖鸡汤,干锅排骨,干锅兔,雪碧听装,排骨,宽粉",
+      "name": "十锅菜(肖坝路理工店)",
+      "location": "103.731690,29.556649",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "354",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "15.00",
+        "opentime2": "周一至周日 08:30-20:00",
+        "rating": "3.7",
+        "open_time": "08:30-20:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/df521e1d771fdda03ac25919f5911897"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/e9fbc41c367ab003a41cceca9b261612"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/905f7afdb99e14bdd562c227fd4ea5f6"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13990695234;15082207833",
+      "id": "B0IRVSR9DU",
+      "address": "肖坝路756号2栋2楼10",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "猪肝",
+      "name": "馋九斗四鲜米线(嘉州新城生活广场店)",
+      "location": "103.731356,29.556639",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B03410Q31Z",
+      "distance": "358",
+      "keytag": "火锅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "19.00",
+        "opentime2": "周一至周日 10:00-22:00 2026-02-06至2026-03-05 全天关闭",
+        "rating": "3.9",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/bf43e250a087eb680c9f8c321a3e67af"
+        }
+      ],
+      "building": [],
+      "typecode": "050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "14781427599",
+      "id": "B0L3ZL1D7R",
+      "address": "绿心街道肖坝路756号2幢1楼15号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "202",
+      "atag": "单人餐,烤鸭",
+      "name": "小龙门原味火锅冒菜(乐山理工店)",
+      "location": "103.731422,29.556597",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": "425",
+      "keytag": "美食街",
+      "importance": [],
+      "biz_ext": {
+        "cost": "15.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.2",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/16072e170694dccbcc2985c8d5d86988"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13488999772",
+      "id": "B0J0MUUST4",
+      "address": "肖坝路222号20栋",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": [],
+      "atag": [],
+      "name": "馋市美食街",
+      "location": "103.735824,29.559290",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFL1JKSU",
+      "distance": "426",
+      "keytag": "烧烤",
+      "importance": [],
+      "biz_ext": {
+        "cost": "43.00",
+        "opentime2": "周一至周日 00:00-02:00,16:00-24:00",
+        "rating": "3.9",
+        "open_time": "00:00-02:00 16:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/88ad157d9ddd1f01f4e582eeb60d1163"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/b6c75fc48cddcd3ce687907541a1eb71"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HU4MHK8V/comment/content_media_external_file_6068_ss__1763998462942_41084781.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "13540563488",
+      "id": "B0HU4MHK8V",
+      "address": "肖坝路与礼士路交叉口东80米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "钵钵鸡,藤椒味钵钵鸡,红油钵钵鸡,原油腰子,招牌羊肉串,双人餐,羊肉串",
+      "name": "耀德钵钵鸡烧烤辣卤",
+      "location": "103.732587,29.556110",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "463",
+      "keytag": "焖锅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "65.00",
+        "opentime2": "周一至周日 09:00-24:00",
+        "rating": "4.2",
+        "open_time": "09:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/d4985f9665143ac82f9878dee23ef54d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/3f3564983d3cf8c5970b32b1606a96c8"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "0833-2103333",
+      "id": "B0K0R5E3V2",
+      "address": "肖坝路659号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "双人餐",
+      "name": "蟹食客(莱茵水岸大门口)",
+      "location": "103.731996,29.555684",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B034102LTR",
+      "distance": "549",
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "24.00",
+        "opentime2": "周一至周日 08:00-24:00",
+        "rating": "4.1",
+        "open_time": "08:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;中餐厅",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/0BD3810D_A98D_437D_8B7C_E5E8655868EC_L0_001_1500_200_1766400348973_65276275.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/1F76785F_92A6_4C9A_9589_2D8714210D88_L0_001_1500_200_1766400348999_25933817.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LR7UJQ2Q/comment/1DFBAB0E_C36E_4150_B403_38754B681E8E_L0_001_1500_200_1766400348976_99369733.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "市中区",
+      "featured_reviews_remake": [],
+      "tel": "17726571534",
+      "id": "B0LR7UJQ2Q",
+      "address": "肖坝路699号嘉州水岸",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "乐山市",
+      "childtype": "320",
+      "atag": "石磨豆花",
+      "name": "光头石磨豆花",
+      "location": "103.733825,29.555323",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    }
+  ],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:49 - INFO - 请求URL: https://restapi.amap.com/v3/place/around
+2026-02-06 21:09:49 - INFO - 请求参数: {
+  "location": "103.731471,29.559818",
+  "keywords": "餐饮服务|中餐厅",
+  "types": "050100",
+  "city": "511100",
+  "radius": "1000",
+  "sortrule": "weight"
+}
+2026-02-06 21:09:49 - INFO - 响应状态码: 200
+2026-02-06 21:09:49 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_USER_KEY",
+  "infocode": "10001"
+}

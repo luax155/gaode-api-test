@@ -1,0 +1,19 @@
+2026-02-06 21:09:43 - INFO - 请求URL: https://restapi.amap.com/v4/grasproad/driving
+2026-02-06 21:09:43 - INFO - 请求参数: {
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:43 - INFO - 请求体: [
+  {
+    "x": 104.076544,
+    "y": 30.581039,
+    "sp": 60,
+    "ag": 270,
+    "tm": 1677840000
+  }
+]
+2026-02-06 21:09:44 - INFO - 响应状态码: 200
+2026-02-06 21:09:44 - INFO - 响应体: {
+  "errcode": 30001,
+  "errdetail": "引擎返回数据异常",
+  "errmsg": "ENGINE_RESPONSE_DATA_ERROR"
+}

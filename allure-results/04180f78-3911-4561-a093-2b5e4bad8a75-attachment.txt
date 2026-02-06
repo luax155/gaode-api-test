@@ -1,0 +1,17 @@
+2026-02-06 21:09:30 - INFO - 请求URL: https://restapi.amap.com/v3/direction/transit/integrated
+2026-02-06 21:09:30 - INFO - 请求参数: {
+  "origin": "103.731471,29.559818",
+  "city": "成都",
+  "cityd": "成都",
+  "strategy": "0",
+  "nightflag": "0",
+  "extensions": "base",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:30 - INFO - 响应状态码: 200
+2026-02-06 21:09:30 - INFO - 响应体: {
+  "status": "0",
+  "info": "MISSING_REQUIRED_PARAMS",
+  "infocode": "20001"
+}

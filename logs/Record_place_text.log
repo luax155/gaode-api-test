@@ -1,0 +1,1051 @@
+2026-02-06 21:09:49 - INFO - 请求URL: https://restapi.amap.com/v3/place/text
+2026-02-06 21:09:49 - INFO - 请求参数: {
+  "key": "abce814e98d09f0a1421846c0a80c851",
+  "keywords": "餐饮服务|快餐厅|麦当劳",
+  "types": "050301",
+  "city": "眉山市",
+  "citylimit": true,
+  "output": "JSON"
+}
+2026-02-06 21:09:50 - INFO - 响应状态码: 200
+2026-02-06 21:09:50 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "8",
+  "infocode": "10000",
+  "pois": [
+    {
+      "parent": "B072900MDG",
+      "distance": [],
+      "keytag": "西式快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "32.00",
+        "opentime2": "周一至周日 11:30-19:00",
+        "rating": "4.0",
+        "open_time": "11:30-19:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/a79ee0a0174f01697128e79ede92bd76"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/5e7a78fbf85fe3383000778fbcbe083c"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "东坡区",
+      "featured_reviews_remake": [],
+      "tel": "4009200715",
+      "id": "B0KU1HPZJA",
+      "address": "中国石化眉山南服务区加油站东侧130米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "311",
+      "atag": "番茄酱",
+      "name": "眉山服务区肯德基",
+      "location": "103.812860,30.098448",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFM8LIP2",
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "28.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "4.3",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/c820a0d41e3edace2e853a9b5f0e21fe"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HURU3BDA/comment/7FB8BA18_4172_4292_8052_9AC00B9BEB29_L0_001_1279_170_1755164544208_95425414.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "仁寿县",
+      "featured_reviews_remake": [],
+      "tel": "19308231328",
+      "id": "B0HURU3BDA",
+      "address": "怀仁大道与迎宾大道交叉口东南侧",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "肯德基(仁寿万达店)",
+      "location": "104.164333,29.988889",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "27.00",
+        "opentime2": "周一至周日 06:00-23:00",
+        "rating": "4.1",
+        "open_time": "06:00-23:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/b77069457368445d7281b1acac3516b0"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/35e517ca4355a3662f92804aebf924d1"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "彭山区",
+      "featured_reviews_remake": [],
+      "tel": "13350718740",
+      "id": "B0H1RS8H8U",
+      "address": "观音街道锦江大道1号四川大学锦江学院第七综合楼1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": [],
+      "atag": "炸鸡,薯条,蛋挞,汉堡",
+      "name": "肯德基(锦江学院店)",
+      "location": "103.873175,30.216425",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFG6H353",
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 06:00-23:00",
+        "rating": "4.3",
+        "open_time": "06:00-23:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/5e7a78fbf85fe3383000778fbcbe083c"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/0c7a8b421e2c71593031529f091832ec"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "洪雅县",
+      "featured_reviews_remake": [],
+      "tel": "0283-8879018",
+      "id": "B0I11M7BNZ",
+      "address": "广场北路与洪州大道交叉路口往北约90米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": "汉堡,鸡腿,薯条",
+      "name": "肯德基(洪雅伊盛店)",
+      "location": "103.364160,29.908282",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFFACQIV",
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.5",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d0a87f377c8ddf776cb3cc18d9aed25d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/423771f81c6ab874ef5f34985404c37c"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "东坡区",
+      "featured_reviews_remake": [],
+      "tel": "4009208801",
+      "id": "B0FFFACQIG",
+      "address": "环湖路东二段100号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": "奥尔良烤翅,香辣鸡腿堡,狂欢盛典花淇淋,香辣鸡翅,玉米乳,虾堡,鸡米花,薯条,蛋挞",
+      "name": "肯德基(环湖店)",
+      "location": "103.845966,30.044980",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFG0G7JH",
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "28.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.3",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d0a87f377c8ddf776cb3cc18d9aed25d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/423771f81c6ab874ef5f34985404c37c"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "仁寿县",
+      "featured_reviews_remake": [],
+      "tel": "028-36230797",
+      "id": "B07290N2R0",
+      "address": "阳光路商业街美家好百货一层肯德基仁寿餐厅",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": "九珍果汁饮料,五味小吃桶,伴鸡伴虾堡,伴鸡伴虾堡土豆泥餐,冰拿铁,冰美式,吮指原味鸡套餐,拿铁,根骨肉相连加,榛果风味冰拿铁,美式,超级外送全家桶,六味小吃桶,圣代,吮指原味鸡,薯条,蔬菜沙拉,现磨咖啡,鸡米花",
+      "name": "肯德基(仁寿店)",
+      "location": "104.145786,29.994654",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFF2H4VZ",
+      "distance": [],
+      "keytag": "西式快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "36.00",
+        "opentime2": "周一至周日 07:00-24:00",
+        "rating": "4.6",
+        "open_time": "07:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d0a87f377c8ddf776cb3cc18d9aed25d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/423771f81c6ab874ef5f34985404c37c"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "东坡区",
+      "featured_reviews_remake": [],
+      "tel": "028-38198003;4009208801",
+      "id": "B0FFFABSC6",
+      "address": "三苏大道东段168号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": "九珍果汁饮料,伴鸡伴虾堡,冰拿铁,冰美式,吮指原味鸡,吮指原味鸡套餐,拿铁,根骨肉相连加,榛果风味冰拿铁,美式,老北京卷土豆泥餐,老北京鸡肉卷,伴鸡伴虾堡土豆泥餐,香辣鸡翅,新奥尔良烤翅,蛋挞,牛肉,汉堡,现磨咖啡,鸡米花,炸鸡,薯条,鸡肉",
+      "name": "肯德基(杭州路店)",
+      "location": "103.831420,30.054404",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    }
+  ],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:50 - INFO - 请求URL: https://restapi.amap.com/v3/place/text
+2026-02-06 21:09:50 - INFO - 请求参数: {
+  "key": "abce814e98d09f0a1421846c0a80c851",
+  "keywords": "",
+  "types": "050301",
+  "city": "眉山市",
+  "citylimit": true,
+  "output": "JSON"
+}
+2026-02-06 21:09:50 - INFO - 响应状态码: 200
+2026-02-06 21:09:50 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "8",
+  "infocode": "10000",
+  "pois": [
+    {
+      "parent": "B072900MDG",
+      "distance": [],
+      "keytag": "西式快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "32.00",
+        "opentime2": "周一至周日 11:30-19:00",
+        "rating": "4.0",
+        "open_time": "11:30-19:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/a79ee0a0174f01697128e79ede92bd76"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/5e7a78fbf85fe3383000778fbcbe083c"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "东坡区",
+      "featured_reviews_remake": [],
+      "tel": "4009200715",
+      "id": "B0KU1HPZJA",
+      "address": "中国石化眉山南服务区加油站东侧130米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "311",
+      "atag": "番茄酱",
+      "name": "眉山服务区肯德基",
+      "location": "103.812860,30.098448",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFM8LIP2",
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "28.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "4.3",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/c820a0d41e3edace2e853a9b5f0e21fe"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HURU3BDA/comment/7FB8BA18_4172_4292_8052_9AC00B9BEB29_L0_001_1279_170_1755164544208_95425414.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "仁寿县",
+      "featured_reviews_remake": [],
+      "tel": "19308231328",
+      "id": "B0HURU3BDA",
+      "address": "怀仁大道与迎宾大道交叉口东南侧",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": [],
+      "name": "肯德基(仁寿万达店)",
+      "location": "104.164333,29.988889",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "27.00",
+        "opentime2": "周一至周日 06:00-23:00",
+        "rating": "4.1",
+        "open_time": "06:00-23:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/b77069457368445d7281b1acac3516b0"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/35e517ca4355a3662f92804aebf924d1"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "彭山区",
+      "featured_reviews_remake": [],
+      "tel": "13350718740",
+      "id": "B0H1RS8H8U",
+      "address": "观音街道锦江大道1号四川大学锦江学院第七综合楼1层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": [],
+      "atag": "炸鸡,薯条,蛋挞,汉堡",
+      "name": "肯德基(锦江学院店)",
+      "location": "103.873175,30.216425",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFG6H353",
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 06:00-23:00",
+        "rating": "4.3",
+        "open_time": "06:00-23:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/5e7a78fbf85fe3383000778fbcbe083c"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/0c7a8b421e2c71593031529f091832ec"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "洪雅县",
+      "featured_reviews_remake": [],
+      "tel": "0283-8879018",
+      "id": "B0I11M7BNZ",
+      "address": "广场北路与洪州大道交叉路口往北约90米",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": "汉堡,鸡腿,薯条",
+      "name": "肯德基(洪雅伊盛店)",
+      "location": "103.364160,29.908282",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFG0G7JH",
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "28.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.3",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d0a87f377c8ddf776cb3cc18d9aed25d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/423771f81c6ab874ef5f34985404c37c"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "仁寿县",
+      "featured_reviews_remake": [],
+      "tel": "028-36230797",
+      "id": "B07290N2R0",
+      "address": "阳光路商业街美家好百货一层肯德基仁寿餐厅",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": "九珍果汁饮料,五味小吃桶,伴鸡伴虾堡,伴鸡伴虾堡土豆泥餐,冰拿铁,冰美式,吮指原味鸡套餐,拿铁,根骨肉相连加,榛果风味冰拿铁,美式,超级外送全家桶,六味小吃桶,圣代,吮指原味鸡,薯条,蔬菜沙拉,现磨咖啡,鸡米花",
+      "name": "肯德基(仁寿店)",
+      "location": "104.145786,29.994654",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFFACQIV",
+      "distance": [],
+      "keytag": "小吃快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "38.00",
+        "opentime2": "周一至周日 00:00-24:00",
+        "rating": "4.5",
+        "open_time": "24小时营业",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d0a87f377c8ddf776cb3cc18d9aed25d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/423771f81c6ab874ef5f34985404c37c"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "东坡区",
+      "featured_reviews_remake": [],
+      "tel": "4009208801",
+      "id": "B0FFFACQIG",
+      "address": "环湖路东二段100号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": "奥尔良烤翅,香辣鸡腿堡,狂欢盛典花淇淋,香辣鸡翅,玉米乳,虾堡,鸡米花,薯条,蛋挞",
+      "name": "肯德基(环湖店)",
+      "location": "103.845966,30.044980",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0FFF2H4VZ",
+      "distance": [],
+      "keytag": "西式快餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "36.00",
+        "opentime2": "周一至周日 07:00-24:00",
+        "rating": "4.6",
+        "open_time": "07:00-24:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;快餐厅;肯德基",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/62e8c0ce15bcc103e31e666dae763967"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/d0a87f377c8ddf776cb3cc18d9aed25d"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/423771f81c6ab874ef5f34985404c37c"
+        }
+      ],
+      "building": [],
+      "typecode": "050301",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "东坡区",
+      "featured_reviews_remake": [],
+      "tel": "028-38198003;4009208801",
+      "id": "B0FFFABSC6",
+      "address": "三苏大道东段168号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "眉山市",
+      "childtype": "202",
+      "atag": "九珍果汁饮料,伴鸡伴虾堡,冰拿铁,冰美式,吮指原味鸡,吮指原味鸡套餐,拿铁,根骨肉相连加,榛果风味冰拿铁,美式,老北京卷土豆泥餐,老北京鸡肉卷,伴鸡伴虾堡土豆泥餐,香辣鸡翅,新奥尔良烤翅,蛋挞,牛肉,汉堡,现磨咖啡,鸡米花,炸鸡,薯条,鸡肉",
+      "name": "肯德基(杭州路店)",
+      "location": "103.831420,30.054404",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    }
+  ],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:50 - INFO - 请求URL: https://restapi.amap.com/v3/place/text
+2026-02-06 21:09:50 - INFO - 请求参数: {
+  "keywords": "餐饮服务|快餐厅|麦当劳",
+  "types": "050301",
+  "city": "眉山市",
+  "citylimit": true,
+  "output": "JSON"
+}
+2026-02-06 21:09:50 - INFO - 响应状态码: 200
+2026-02-06 21:09:50 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_USER_KEY",
+  "infocode": "10001"
+}
+2026-02-06 21:09:50 - INFO - 请求URL: https://restapi.amap.com/v3/place/text
+2026-02-06 21:09:50 - INFO - 请求参数: {
+  "key": "abce814e98d09f0a1421846c0a80c851",
+  "keywords": "打怪搜|怪兽|搜",
+  "types": "050301",
+  "city": "眉山市",
+  "citylimit": true,
+  "output": "JSON"
+}
+2026-02-06 21:09:51 - INFO - 响应状态码: 200
+2026-02-06 21:09:51 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "0",
+  "infocode": "10000",
+  "pois": [],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:51 - INFO - 请求URL: https://restapi.amap.com/v3/place/text
+2026-02-06 21:09:51 - INFO - 请求参数: {
+  "key": "abce814e98d09f0a1421846c0a80c851",
+  "keywords": "餐饮服务|快餐厅|麦当劳",
+  "types": "@@@@@",
+  "city": "眉山市",
+  "citylimit": true,
+  "output": "JSON"
+}
+2026-02-06 21:09:51 - INFO - 响应状态码: 200
+2026-02-06 21:09:51 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "0",
+  "infocode": "10000",
+  "pois": [],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:51 - INFO - 请求URL: https://restapi.amap.com/v3/place/text
+2026-02-06 21:09:51 - INFO - 请求参数: {
+  "key": "abce814e98d09f0a1421846c0a80c851",
+  "keywords": "餐饮服务|快餐厅|麦当劳",
+  "types": "020100",
+  "city": "眉山市",
+  "citylimit": true,
+  "output": "JSON"
+}
+2026-02-06 21:09:51 - INFO - 响应状态码: 200
+2026-02-06 21:09:51 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "0",
+  "infocode": "10000",
+  "pois": [],
+  "status": "1",
+  "info": "OK"
+}
+2026-02-06 21:09:51 - INFO - 请求URL: https://restapi.amap.com/v3/place/text
+2026-02-06 21:09:51 - INFO - 请求参数: {
+  "key": "abce814e98d09f0a1421846c0a80c851",
+  "keywords": "餐饮服务|快餐厅|麦当劳",
+  "types": "050301",
+  "city": "东京市",
+  "citylimit": true,
+  "output": "JSON"
+}
+2026-02-06 21:09:52 - INFO - 响应状态码: 200
+2026-02-06 21:09:52 - INFO - 响应体: {
+  "suggestion": {
+    "keywords": [],
+    "cities": [
+      {
+        "num": [],
+        "name": "北京市"
+      },
+      {
+        "num": [],
+        "name": "天津市"
+      },
+      {
+        "num": [],
+        "name": "唐山市"
+      },
+      {
+        "num": [],
+        "name": "秦皇岛市"
+      },
+      {
+        "num": [],
+        "name": "邯郸市"
+      },
+      {
+        "num": [],
+        "name": "邢台市"
+      },
+      {
+        "num": [],
+        "name": "保定市"
+      },
+      {
+        "num": [],
+        "name": "沧州市"
+      },
+      {
+        "num": [],
+        "name": "长治市"
+      },
+      {
+        "num": [],
+        "name": "晋中市"
+      },
+      {
+        "num": [],
+        "name": "运城市"
+      },
+      {
+        "num": [],
+        "name": "忻州市"
+      },
+      {
+        "num": [],
+        "name": "包头市"
+      },
+      {
+        "num": [],
+        "name": "白山市"
+      },
+      {
+        "num": [],
+        "name": "齐齐哈尔市"
+      },
+      {
+        "num": [],
+        "name": "上海市"
+      },
+      {
+        "num": [],
+        "name": "南京市"
+      },
+      {
+        "num": [],
+        "name": "无锡市"
+      },
+      {
+        "num": [],
+        "name": "苏州市"
+      },
+      {
+        "num": [],
+        "name": "南通市"
+      },
+      {
+        "num": [],
+        "name": "盐城市"
+      },
+      {
+        "num": [],
+        "name": "扬州市"
+      },
+      {
+        "num": [],
+        "name": "泰州市"
+      },
+      {
+        "num": [],
+        "name": "宁波市"
+      },
+      {
+        "num": [],
+        "name": "湖州市"
+      },
+      {
+        "num": [],
+        "name": "绍兴市"
+      },
+      {
+        "num": [],
+        "name": "台州市"
+      },
+      {
+        "num": [],
+        "name": "淮南市"
+      },
+      {
+        "num": [],
+        "name": "阜阳市"
+      },
+      {
+        "num": [],
+        "name": "六安市"
+      },
+      {
+        "num": [],
+        "name": "池州市"
+      },
+      {
+        "num": [],
+        "name": "福州市"
+      },
+      {
+        "num": [],
+        "name": "漳州市"
+      },
+      {
+        "num": [],
+        "name": "南昌市"
+      },
+      {
+        "num": [],
+        "name": "赣州市"
+      },
+      {
+        "num": [],
+        "name": "上饶市"
+      },
+      {
+        "num": [],
+        "name": "青岛市"
+      },
+      {
+        "num": [],
+        "name": "淄博市"
+      },
+      {
+        "num": [],
+        "name": "东营市"
+      },
+      {
+        "num": [],
+        "name": "济宁市"
+      },
+      {
+        "num": [],
+        "name": "威海市"
+      },
+      {
+        "num": [],
+        "name": "开封市"
+      },
+      {
+        "num": [],
+        "name": "新乡市"
+      },
+      {
+        "num": [],
+        "name": "焦作市"
+      },
+      {
+        "num": [],
+        "name": "周口市"
+      },
+      {
+        "num": [],
+        "name": "十堰市"
+      },
+      {
+        "num": [],
+        "name": "长沙市"
+      },
+      {
+        "num": [],
+        "name": "株洲市"
+      },
+      {
+        "num": [],
+        "name": "岳阳市"
+      },
+      {
+        "num": [],
+        "name": "深圳市"
+      },
+      {
+        "num": [],
+        "name": "珠海市"
+      },
+      {
+        "num": [],
+        "name": "佛山市"
+      },
+      {
+        "num": [],
+        "name": "柳州市"
+      },
+      {
+        "num": [],
+        "name": "梧州市"
+      },
+      {
+        "num": [],
+        "name": "海口市"
+      },
+      {
+        "num": [],
+        "name": "重庆市"
+      },
+      {
+        "num": [],
+        "name": "遂宁市"
+      },
+      {
+        "num": [],
+        "name": "楚雄彝族自治州"
+      },
+      {
+        "num": [],
+        "name": "海东市"
+      },
+      {
+        "num": [],
+        "name": "银川市"
+      },
+      {
+        "num": [],
+        "name": "香港特别行政区"
+      }
+    ]
+  },
+  "count": "0",
+  "infocode": "10000",
+  "pois": [],
+  "status": "1",
+  "info": "OK"
+}

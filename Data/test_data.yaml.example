@@ -1,0 +1,20 @@
+config:
+  base_url: https://restapi.amap.com
+  api_key: " put your gaode_Aip_key"
+
+geocode:
+  geocode_url: /v3/geocode/geo
+geocode_regeo:
+  geocode_regeourl: /v3/geocode/regeo
+direction_walking:
+  walking-url: /v3/direction/walking
+direction_transit:
+  transit-url: /v3/direction/transit/integrated
+direction_driving:
+  driving_url: /v3/direction/driving
+distance_measurement:
+  distance_url: /v3/distance
+get_district:
+  district_url: /v3/config/district
+get_ip:
+  ip_url: /v3/ip

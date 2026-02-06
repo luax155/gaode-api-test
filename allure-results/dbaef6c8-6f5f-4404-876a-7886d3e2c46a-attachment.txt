@@ -1,0 +1,13 @@
+2026-02-06 21:09:41 - INFO - 请求URL: https://restapi.amap.com/v3/config/district
+2026-02-06 21:09:41 - INFO - 请求参数: {
+  "keywords": "成都市",
+  "subdistrict": "2",
+  "page": "1",
+  "extensions": "base"
+}
+2026-02-06 21:09:42 - INFO - 响应状态码: 200
+2026-02-06 21:09:42 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_USER_KEY",
+  "infocode": "10001"
+}

@@ -1,0 +1,15 @@
+2026-02-06 21:09:35 - INFO - 请求URL: https://restapi.amap.com/v3/distance
+2026-02-06 21:09:35 - INFO - 请求参数: {
+  "origins": "104.065861,30.657401",
+  "destination": "",
+  "type": "0",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:36 - INFO - 响应状态码: 200
+2026-02-06 21:09:36 - INFO - 响应体: {
+  "status": "0",
+  "info": "MISSING_REQUIRED_PARAMS",
+  "infocode": "20001",
+  "results": []
+}

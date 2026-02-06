@@ -1,0 +1,13 @@
+2026-02-06 21:09:34 - INFO - 请求URL: https://restapi.amap.com/v3/direction/walking
+2026-02-06 21:09:34 - INFO - 请求参数: {
+  "origin": "104.063402,30.568744",
+  "destination": "108.959354,34.219842",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:34 - INFO - 响应状态码: 200
+2026-02-06 21:09:34 - INFO - 响应体: {
+  "status": "0",
+  "info": "OVER_DIRECTION_RANGE",
+  "infocode": "20803"
+}

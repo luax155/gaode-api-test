@@ -1,0 +1,2291 @@
+2026-02-06 21:09:41 - INFO - 请求URL: https://restapi.amap.com/v3/config/district
+2026-02-06 21:09:41 - INFO - 请求参数: {
+  "keywords": "成都市",
+  "subdistrict": "4",
+  "page": "1",
+  "extensions": "base",
+  "output": "JSON",
+  "key": "abce814e98d09f0a1421846c0a80c851"
+}
+2026-02-06 21:09:41 - INFO - 响应状态码: 200
+2026-02-06 21:09:41 - INFO - 响应体: {
+  "status": "1",
+  "info": "OK",
+  "infocode": "10000",
+  "count": "1",
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "districts": [
+    {
+      "citycode": "028",
+      "adcode": "510100",
+      "name": "成都市",
+      "center": "104.066301,30.572961",
+      "level": "city",
+      "districts": [
+        {
+          "citycode": "028",
+          "adcode": "510182",
+          "name": "彭州市",
+          "center": "103.957706,30.990463",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "天彭街道",
+              "center": "103.982795,31.017705",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "隆丰街道",
+              "center": "104.036524,31.059623",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "九尺镇",
+              "center": "104.083216,31.000932",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "通济镇",
+              "center": "103.856218,31.169947",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "丹景山镇",
+              "center": "103.876180,31.061973",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "敖平镇",
+              "center": "103.946551,31.175575",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "桂花镇",
+              "center": "103.821765,31.039913",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "白鹿镇",
+              "center": "103.857591,31.156654",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "葛仙山镇",
+              "center": "103.920802,31.163971",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "濛阳街道",
+              "center": "104.106626,31.031694",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "龙门山镇",
+              "center": "103.802874,31.166024",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "致和街道",
+              "center": "103.888120,30.953952",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510182",
+              "name": "丽春镇",
+              "center": "103.892068,30.967789",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510185",
+          "name": "简阳市",
+          "center": "104.547644,30.410937",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "赤水街道",
+              "center": "104.446816,30.404883",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "东溪街道",
+              "center": "104.628670,30.399641",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "新市街道",
+              "center": "104.554447,30.297254",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "贾家街道",
+              "center": "104.336358,30.418803",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "福田街道",
+              "center": "104.358158,30.251967",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "石盘街道",
+              "center": "104.400897,30.471519",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "三岔街道",
+              "center": "104.278249,30.274212",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "养马街道",
+              "center": "104.451405,30.588299",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "玉成街道",
+              "center": "104.302536,30.361274",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "简城街道",
+              "center": "104.498655,30.370308",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "平泉街道",
+              "center": "104.711086,30.358676",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "草池街道",
+              "center": "104.439311,30.341443",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "禾丰镇",
+              "center": "104.657506,30.371061",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "杨家镇",
+              "center": "104.557133,30.298444",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "石板凳街道",
+              "center": "104.477422,30.299583",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "三星镇",
+              "center": "104.648512,30.552892",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "云龙镇",
+              "center": "104.750163,30.460278",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "镇金镇",
+              "center": "104.376357,30.221719",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "芦葭镇",
+              "center": "104.511501,30.289583",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "武庙镇",
+              "center": "104.299874,30.380225",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "雷家镇",
+              "center": "104.523421,30.235913",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "踏水镇",
+              "center": "104.675034,30.607876",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "宏缘镇",
+              "center": "104.578539,30.594076",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "石钟镇",
+              "center": "104.607572,30.521362",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "三合镇",
+              "center": "104.719305,30.431211",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "平武镇",
+              "center": "104.682353,30.424142",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "江源镇",
+              "center": "104.595591,30.239368",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "涌泉镇",
+              "center": "104.819837,30.368046",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "海螺镇",
+              "center": "104.393430,30.370455",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "青龙镇",
+              "center": "104.671240,30.483035",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "高明镇",
+              "center": "104.296355,30.375338",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "董家埂镇",
+              "center": "104.311004,30.212879",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "壮溪镇",
+              "center": "104.545949,30.540445",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "丹景街道",
+              "center": "104.232077,30.281366",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "射洪坝街道",
+              "center": "104.619378,30.439863",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "施家镇",
+              "center": "104.737974,30.319992",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510185",
+              "name": "石桥街道",
+              "center": "104.500371,30.414605",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510131",
+          "name": "蒲江县",
+          "center": "103.506478,30.197558",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "鹤山街道",
+              "center": "103.585892,30.239206",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "寿安街道",
+              "center": "103.583556,30.247661",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "成佳镇",
+              "center": "103.406335,30.202863",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "甘溪镇",
+              "center": "103.377760,30.227779",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "大兴镇",
+              "center": "103.467916,30.252997",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "朝阳湖镇",
+              "center": "103.406416,30.196632",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "大塘镇",
+              "center": "103.368687,30.301315",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510131",
+              "name": "西来镇",
+              "center": "103.564502,30.277477",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510116",
+          "name": "双流区",
+          "center": "103.92342,30.574884",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "东升街道",
+              "center": "103.924901,30.608411",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "中和街道",
+              "center": "104.122501,30.537143",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "万安街道",
+              "center": "104.118758,30.443813",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "兴隆街道",
+              "center": "104.146786,30.444479",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "永安镇",
+              "center": "104.005409,30.344888",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "煎茶街道",
+              "center": "104.097841,30.340988",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "永兴街道",
+              "center": "104.103271,30.375349",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "太平街道",
+              "center": "104.250371,30.456965",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "黄水镇",
+              "center": "103.936264,30.544597",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "籍田街道",
+              "center": "104.079820,30.255462",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "黄龙溪镇",
+              "center": "103.950999,30.303876",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "怡心街道",
+              "center": "104.024527,30.455678",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "华阳街道",
+              "center": "104.053057,30.528713",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "彭镇",
+              "center": "103.885680,30.552281",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "九江街道",
+              "center": "103.950607,30.614137",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "黄甲街道",
+              "center": "103.928278,30.459249",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "西航港街道",
+              "center": "103.997668,30.508327",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "新兴街道",
+              "center": "104.159397,30.439003",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510116",
+              "name": "正兴街道",
+              "center": "104.014096,30.439303",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510105",
+          "name": "青羊区",
+          "center": "104.062415,30.674583",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "府南街道",
+              "center": "104.016254,30.682432",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "康河街道",
+              "center": "103.918582,30.695436",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "蔡桥街道",
+              "center": "103.942785,30.658087",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "草堂街道",
+              "center": "104.027473,30.658731",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "光华街道",
+              "center": "104.006360,30.653590",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "草市街街道",
+              "center": "104.058219,30.681778",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "文家街道",
+              "center": "103.919086,30.701136",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "金沙街道",
+              "center": "104.013079,30.683166",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "少城街道",
+              "center": "104.047872,30.665054",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "黄田坝街道",
+              "center": "103.964153,30.689380",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "西御河街道",
+              "center": "104.074508,30.665694",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510105",
+              "name": "苏坡街道",
+              "center": "103.979932,30.677373",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510106",
+          "name": "金牛区",
+          "center": "104.052236,30.691359",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "九里堤街道",
+              "center": "104.060611,30.695927",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "抚琴街道",
+              "center": "104.057111,30.688813",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "驷马桥街道",
+              "center": "104.081096,30.690533",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "荷花池街道",
+              "center": "104.059402,30.679669",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "营门口街道",
+              "center": "104.033759,30.694236",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "沙河源街道",
+              "center": "104.059375,30.702373",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "凤凰山街道",
+              "center": "104.068864,30.731363",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "五块石街道",
+              "center": "104.060717,30.718754",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "茶店子街道",
+              "center": "104.008109,30.696719",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "天回镇街道",
+              "center": "104.075521,30.763720",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "西安路街道",
+              "center": "104.044970,30.682158",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "金泉街道",
+              "center": "103.965337,30.725025",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510106",
+              "name": "西华街道",
+              "center": "103.963668,30.780147",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510129",
+          "name": "大邑县",
+          "center": "103.51226,30.573004",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "悦来镇",
+              "center": "103.419220,30.662163",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "晋原街道",
+              "center": "103.521350,30.594471",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "青霞街道",
+              "center": "103.517391,30.643223",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "出江镇",
+              "center": "103.343624,30.667962",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "西岭镇",
+              "center": "103.011484,30.791966",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "王泗镇",
+              "center": "103.529369,30.457010",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "鹤鸣镇",
+              "center": "103.364485,30.641073",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "花水湾镇",
+              "center": "103.258006,30.511322",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "沙渠街道",
+              "center": "103.681048,30.528029",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "新场镇",
+              "center": "103.476232,30.529885",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510129",
+              "name": "安仁镇",
+              "center": "103.554910,30.437644",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510115",
+          "name": "温江区",
+          "center": "103.856423,30.681956",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "天府街道",
+              "center": "103.790600,30.651932",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "柳城街道",
+              "center": "103.857527,30.691572",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "万春镇",
+              "center": "103.796029,30.782697",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "永宁街道",
+              "center": "103.925621,30.705666",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "公平街道",
+              "center": "103.858621,30.714246",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "和盛镇",
+              "center": "103.778132,30.679545",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "寿安镇",
+              "center": "103.728144,30.756750",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "涌泉街道",
+              "center": "103.874820,30.683294",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510115",
+              "name": "金马街道",
+              "center": "103.770495,30.651743",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510184",
+          "name": "崇州市",
+          "center": "103.673025,30.630183",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "崇阳街道",
+              "center": "103.703616,30.656771",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "羊马街道",
+              "center": "103.725591,30.639021",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "江源街道",
+              "center": "103.759539,30.570684",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "大划街道",
+              "center": "103.728283,30.607372",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "崇庆街道",
+              "center": "103.722532,30.613434",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "廖家镇",
+              "center": "103.677782,30.687778",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "元通镇",
+              "center": "103.588875,30.696090",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "观胜镇",
+              "center": "103.691422,30.725089",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "怀远镇",
+              "center": "103.571183,30.741224",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "文井江镇",
+              "center": "103.187346,30.739524",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "白头镇",
+              "center": "103.630481,30.598341",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "道明镇",
+              "center": "103.611947,30.634211",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "三江街道",
+              "center": "103.818647,30.550595",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "隆兴镇",
+              "center": "103.692215,30.583128",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510184",
+              "name": "街子镇",
+              "center": "103.519584,30.764283",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510104",
+          "name": "锦江区",
+          "center": "104.117262,30.598726",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "锦华路街道",
+              "center": "104.113531,30.614942",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "柳江街道",
+              "center": "104.099060,30.571332",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "东湖街道",
+              "center": "104.098642,30.613154",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "锦官驿街道",
+              "center": "104.090627,30.641112",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "牛市口街道",
+              "center": "104.109699,30.642301",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "成龙路街道",
+              "center": "104.138004,30.619120",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "书院街街道",
+              "center": "104.090324,30.656296",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "狮子山街道",
+              "center": "104.127647,30.619367",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "三圣街道",
+              "center": "104.108018,30.557611",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "沙河街道",
+              "center": "104.104401,30.634359",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510104",
+              "name": "春熙路街道",
+              "center": "104.079655,30.654242",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510121",
+          "name": "金堂县",
+          "center": "104.411871,30.86203",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "白果街道",
+              "center": "104.547726,30.635014",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "五凤镇",
+              "center": "104.450487,30.658625",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "金龙镇",
+              "center": "104.675295,30.740409",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "淮口街道",
+              "center": "104.479098,30.797116",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "高板街道",
+              "center": "104.626324,30.614782",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "土桥镇",
+              "center": "104.788953,30.516583",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "转龙镇",
+              "center": "104.693573,30.638314",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "竹篙镇",
+              "center": "104.841490,30.649390",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "又新镇",
+              "center": "104.852370,30.584970",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "三溪镇",
+              "center": "104.580592,30.764898",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "栖贤街道",
+              "center": "104.469452,30.863461",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "赵镇街道",
+              "center": "104.480585,30.864590",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "官仓街道",
+              "center": "104.422074,30.893369",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "福兴镇",
+              "center": "104.628231,30.851924",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "云合镇",
+              "center": "104.794191,30.494696",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510121",
+              "name": "赵家镇",
+              "center": "104.616115,30.800882",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510183",
+          "name": "邛崃市",
+          "center": "103.464176,30.41029",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "临邛街道",
+              "center": "103.556223,30.430121",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "高埂街道",
+              "center": "103.620990,30.427843",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "火井镇",
+              "center": "103.120916,30.393458",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "平乐镇",
+              "center": "103.373740,30.328257",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "夹关镇",
+              "center": "103.197148,30.236295",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "临济镇",
+              "center": "103.307050,30.347442",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "文君街道",
+              "center": "103.540975,30.332983",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "羊安街道",
+              "center": "103.667916,30.326576",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "固驿街道",
+              "center": "103.560232,30.398022",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "天台山镇",
+              "center": "103.061834,30.266755",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "南宝山镇",
+              "center": "103.212729,30.502054",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "大同镇",
+              "center": "103.351509,30.397644",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "桑园镇",
+              "center": "103.535769,30.448076",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510183",
+              "name": "孔明街道",
+              "center": "103.429782,30.360031",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510118",
+          "name": "新津区",
+          "center": "103.810906,30.410404",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "五津街道",
+              "center": "103.838549,30.420879",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "普兴街道",
+              "center": "103.899246,30.470938",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "花桥街道",
+              "center": "103.872586,30.403089",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "花源街道",
+              "center": "103.883539,30.445020",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "安西镇",
+              "center": "103.763956,30.408261",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "兴义镇",
+              "center": "103.817554,30.525135",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "宝墩镇",
+              "center": "103.765930,30.405355",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510118",
+              "name": "永商镇",
+              "center": "103.828785,30.344764",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510107",
+          "name": "武侯区",
+          "center": "104.043246,30.641849",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "浆洗街街道",
+              "center": "104.056601,30.641299",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "望江路街道",
+              "center": "104.083802,30.620530",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "玉林街道",
+              "center": "104.059876,30.646360",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "火车南站街道",
+              "center": "104.077020,30.620342",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "晋阳街道",
+              "center": "103.992021,30.653264",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "红牌楼街道",
+              "center": "104.016030,30.628722",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "簇桥街道",
+              "center": "103.979826,30.615398",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "芳草街街道",
+              "center": "104.042344,30.611092",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "肖家河街道",
+              "center": "104.035557,30.626779",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "石羊街道",
+              "center": "104.059961,30.575114",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "桂溪街道",
+              "center": "104.013529,30.537533",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "金花桥街道",
+              "center": "103.954137,30.635364",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "簇锦街道",
+              "center": "104.015279,30.610308",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "华兴街道",
+              "center": "104.013563,30.616398",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510107",
+              "name": "机投桥街道",
+              "center": "103.998723,30.640052",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510181",
+          "name": "都江堰市",
+          "center": "103.647193,30.988763",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "奎光塔街道",
+              "center": "103.655023,30.956228",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "幸福街道",
+              "center": "103.665151,30.961969",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "银杏街道",
+              "center": "103.649159,31.035863",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "石羊镇",
+              "center": "103.631293,30.774927",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "灌口街道",
+              "center": "103.634521,31.013826",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "玉堂街道",
+              "center": "103.550484,30.908777",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "天马镇",
+              "center": "103.660933,30.997007",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "龙池镇",
+              "center": "103.670693,31.355859",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "聚源镇",
+              "center": "103.691554,30.974780",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "青城山镇",
+              "center": "103.672695,30.902399",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510181",
+              "name": "蒲阳街道",
+              "center": "103.637702,31.040440",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510117",
+          "name": "郫都区",
+          "center": "103.900486,30.795113",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "郫筒街道",
+              "center": "103.859733,30.805718",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "安德街道",
+              "center": "103.782898,30.890930",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "安靖街道",
+              "center": "104.016697,30.754254",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "团结街道",
+              "center": "103.976381,30.792738",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "唐昌镇",
+              "center": "103.781804,30.893452",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "三道堰镇",
+              "center": "103.896582,30.847100",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "友爱镇",
+              "center": "103.860012,30.804115",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "德源街道",
+              "center": "103.852068,30.795053",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "合作街道",
+              "center": "103.947581,30.758110",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "红光街道",
+              "center": "103.894942,30.836596",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510117",
+              "name": "犀浦街道",
+              "center": "103.964463,30.794355",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510112",
+          "name": "龙泉驿区",
+          "center": "104.27536,30.556808",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "龙泉街道",
+              "center": "104.259060,30.540511",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "十陵街道",
+              "center": "104.220807,30.632610",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "同安街道",
+              "center": "104.271219,30.617179",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "柏合街道",
+              "center": "104.308866,30.523441",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "东安街道",
+              "center": "104.258971,30.618146",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "山泉镇",
+              "center": "104.309429,30.589512",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "洛带镇",
+              "center": "104.279424,30.656082",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "洪安镇",
+              "center": "104.289777,30.654455",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "西河街道",
+              "center": "104.199622,30.675817",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510112",
+              "name": "大面街道",
+              "center": "104.215952,30.593925",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510113",
+          "name": "青白江区",
+          "center": "104.251342,30.8786",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510113",
+              "name": "大弯街道",
+              "center": "104.243202,30.861545",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510113",
+              "name": "大同街道",
+              "center": "104.304222,30.898512",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510113",
+              "name": "清泉镇",
+              "center": "104.354555,30.783921",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510113",
+              "name": "城厢镇",
+              "center": "104.246141,30.863047",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510113",
+              "name": "福洪镇",
+              "center": "104.348463,30.779387",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510113",
+              "name": "姚渡镇",
+              "center": "104.275666,30.739731",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510113",
+              "name": "弥牟镇",
+              "center": "104.170845,30.879412",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510108",
+          "name": "成华区",
+          "center": "104.101452,30.659966",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "青龙街道",
+              "center": "104.110455,30.697368",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "猛追湾街道",
+              "center": "104.102380,30.660134",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "府青路街道",
+              "center": "104.121178,30.679333",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "万年场街道",
+              "center": "104.143535,30.649527",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "跳蹬河街道",
+              "center": "104.135302,30.663554",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "双桥子街道",
+              "center": "104.108258,30.665806",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "白莲池街道",
+              "center": "104.165754,30.724075",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "龙潭街道",
+              "center": "104.138749,30.704487",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "二仙桥街道",
+              "center": "104.152284,30.687930",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "双水碾街道",
+              "center": "104.077574,30.715274",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510108",
+              "name": "保和街道",
+              "center": "104.146457,30.641526",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        },
+        {
+          "citycode": "028",
+          "adcode": "510114",
+          "name": "新都区",
+          "center": "104.158593,30.823568",
+          "level": "district",
+          "districts": [
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "新繁街道",
+              "center": "104.046329,30.826298",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "斑竹园街道",
+              "center": "104.102341,30.791819",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "军屯镇",
+              "center": "104.118946,30.912421",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "清流镇",
+              "center": "104.018038,30.948372",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "三河街道",
+              "center": "104.179865,30.771744",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "桂湖街道",
+              "center": "104.117820,30.806229",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "新都街道",
+              "center": "104.255496,30.790162",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "大丰街道",
+              "center": "104.070733,30.767736",
+              "level": "street",
+              "districts": []
+            },
+            {
+              "citycode": "028",
+              "adcode": "510114",
+              "name": "石板滩街道",
+              "center": "104.180294,30.761641",
+              "level": "street",
+              "districts": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

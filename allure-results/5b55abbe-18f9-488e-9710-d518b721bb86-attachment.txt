@@ -1,0 +1,970 @@
+{
+  "suggestion": {
+    "keywords": [],
+    "cities": []
+  },
+  "count": "36",
+  "infocode": "10000",
+  "pois": [
+    {
+      "parent": "B0FFGWUOC3",
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "90.00",
+        "opentime2": "周一至周日 11:00-14:30,17:00-21:00",
+        "rating": "4.5",
+        "open_time": "11:00-14:30 17:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFJC7R78/comment/content_media_external_file_100004292_1766013936493_37625087.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFJC7R78/comment/5AD404E4_4737_47E5_BD62_1DB093545A21_L0_001_1280_170_1761569637853_27248576.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFJC7R78/comment/1f53dc64a0f401c41974ac24e879ab58_2048_2048_80.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "13980097060",
+      "id": "B0FFJC7R78",
+      "address": "聚龙路988号尚品奥莱广场A座4层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "201",
+      "atag": "韭黄鲜虾肠粉,红烧乳鸽,牛肉,深井烧鹅皇,大排档,白切鸡,鸡肉,双人餐",
+      "name": "粤港美食(成都武侯万达店)",
+      "location": "103.997619,30.621482",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B001C8O6GM",
+      "distance": [],
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "277.00",
+        "opentime2": "周一至周五 09:30-10:30,17:00-22:30；周六至周日 09:30-22:30",
+        "rating": "4.4",
+        "open_time": "09:30-22:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;综合酒楼|餐饮服务;中餐厅;广东菜(粤菜)|商务住宅;楼宇;商务写字楼",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/2d3074855a34d4b0634188efa44958a4"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B001C7Y9OD/comment/66eb51449051012a3642eb24a186045b_2048_2048_80.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B001C7Y9OD/comment/d33a3cc25b18b8eac56cf4ec1d9a4364_2048_2048_80.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050101|050103|120201",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "028-80668666;028-85254666",
+      "id": "B001C7Y9OD",
+      "address": "磨子街7号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "202",
+      "atag": "鱿鱼,北京烤鸭,鲍鱼",
+      "name": "科华廊桥酒楼(新棕北商务大厦店)",
+      "location": "104.073709,30.629758",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "101.00",
+        "opentime2": "周一至周日 11:00-22:30",
+        "rating": "4.7",
+        "open_time": "11:00-22:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFILER2P/comment/content_media_external_images_media_1000046877_ss__1760714076881_75334806.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFILER2P/comment/126D765A_87CB_4773_81C9_8579103FAAAD_L0_001_2048_153_1756349675029_59142942.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFILER2P/comment/9ee7885a108af91f194036f97c228a92_2048_2048_80.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "028-66291999;19983520289",
+      "id": "B0FFILER2P",
+      "address": "紫荆西路8号附一号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": [],
+      "atag": "点心,堂食,特色菜,大排档,虾饺,全记黑棕烧鹅,白切鸡姜蓉汁,干炒牛河",
+      "name": "全记传统粤菜(紫荆店)",
+      "location": "104.048659,30.616434",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0GUNXKUD8",
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "274.00",
+        "opentime2": "周一至周日 11:30-14:30,17:30-21:00",
+        "rating": "4.6",
+        "open_time": "11:30-14:30 17:30-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFFZENQN/comment/b09cb00480ead8d405b140d26f65b9f1_2048_2048_80.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFFZENQN/comment/content_media_external_file_1000228350_ss__1768892972217_03415677.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFFZENQN/comment/65c3e48b1268f918dc674c4c9b7ea09c_2048_2048_80.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "锦江区",
+      "featured_reviews_remake": [],
+      "tel": "19980703556",
+      "id": "B0FFFZENQN",
+      "address": "红星路三段1号成都国际金融中心成都尼依格罗酒店2楼",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "201",
+      "atag": "自助餐,杨枝甘露,牛肉,椰香桂花糕位,碳烤蜜汁叉烧,红米肠粉,笋尖鲜虾饺皇",
+      "name": "玥轩Yue Hin(IFS国际金融中心店)",
+      "location": "104.082133,30.654779",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "56.00",
+        "opentime2": "周一至周日 09:00-22:00",
+        "rating": "4.3",
+        "open_time": "09:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0I63CZ6AJ/comment/content_media_external_images_media_1000023679_ss__1730549259620_35307666.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0I63CZ6AJ/comment/content_media_external_images_media_1000023680_ss__1730549259619_51960205.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0FFF9VGMG/comment/content_media_external_file_1000024512_ss__1759404882679_41521702.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "1",
+      "poiweight": [],
+      "adname": "锦江区",
+      "featured_reviews_remake": [],
+      "tel": "18666610839",
+      "id": "B0FFF9VGMG",
+      "address": "三圣街55号(春熙路地铁站E2口步行270米)",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": [],
+      "atag": "小吃街,干炒牛河",
+      "name": "粤拭轩茶餐厅(太古里店)",
+      "location": "104.080069,30.650729",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "茶餐厅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "51.00",
+        "opentime2": "周一至周日 11:00-21:00",
+        "rating": "4.2",
+        "open_time": "11:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/2ee91179c70454e02ccc65ac71c0bef5"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1d176041b4f806e75c863f1284d2a528"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/19b9f6add0d75a72f1dc02d0f7e46b8e"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "锦江区",
+      "featured_reviews_remake": [],
+      "tel": "028-67760460;18093966430",
+      "id": "B0JKXSNJMP",
+      "address": "金石路316号8-1-3B",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": [],
+      "atag": [],
+      "name": "港炉烧鹅茶餐厅(中鼎316店)",
+      "location": "104.091527,30.591845",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0GUNXKUD8",
+      "distance": [],
+      "keytag": "茶餐厅",
+      "importance": [],
+      "biz_ext": {
+        "cost": "53.00",
+        "opentime2": "周一至周日 11:00-21:00",
+        "rating": "4.3",
+        "open_time": "11:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/4f8d9939007f9eb4e28d23a0163a9e82"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/1f4d8b09c078099a54b53a3a576f1b02"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/aa79026fc1b619c2c9c168a62a89d238"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "锦江区",
+      "featured_reviews_remake": [],
+      "tel": "13158707675",
+      "id": "B0JKSCYLTJ",
+      "address": "红星路三段一号IFS国际金融中心LG1食通天",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "202",
+      "atag": "叉烧,拌饭,烧鹅",
+      "name": "港炉烧鹅茶餐厅(IFS国金店)",
+      "location": "104.081572,30.654527",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B001C08P4W",
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "51.00",
+        "opentime2": "周一至周日 11:00-21:00",
+        "rating": "4.3",
+        "open_time": "11:00-21:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/bf2612a25d0538fbfccf56fac6b70692"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/9fadbd1bc95bd59c27077511b590b7b3"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/9054209d7e9f368b12869b14cf069b09"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "028-86611608;17311831383",
+      "id": "B0IUY78J6Y",
+      "address": "航空路6号丰德国际广场E座一楼商铺(近星巴克)",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "202",
+      "atag": "单人餐,双人餐,清远白切鸡",
+      "name": "港炉烧鹅茶餐厅(航空路店)",
+      "location": "104.070685,30.615317",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0GUNXKUD8",
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "109.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.6",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/973bd3fabca36133bdba4483bf6cc31c"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/c38fb5e2602d636979c3a64610a787e8"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HU1OEP8B/comment/content_media_external_file_43272_ss__1769357610702_33273781.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "锦江区",
+      "featured_reviews_remake": [],
+      "tel": "028-86133310",
+      "id": "B0HU1OEP8B",
+      "address": "红星路三段1号成都国际金融中心商场六层L607号商铺",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "201",
+      "atag": "柠香牛肉球,乳鸽,百合酱蒸凤爪,特色蒸排骨,荔湾艇仔粥,原只椰子炖竹丝鸡汤,蜜汁叉烧包,招牌虾饺皇,招牌陈醋浸凤爪,芫茜牛肉肠,凤凰流沙包,生煎韭菜饺,松化鸡蛋挞,潮州蒸粉果,金莎红米肠,香芒夹心椰汁糕,招牌烧卖,凉拌爽口黑木耳,招牌靓油条,灌汤姜汁小笼包,鼓油皇三丝炒面,沙爹金钱肚,油条,点心,鸡肉",
+      "name": "点都德(锦粤壹号IFS国金店)",
+      "location": "104.080868,30.654460",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "80.00",
+        "opentime2": "周一至周五 10:00-21:30；周六至周日 09:00-21:30 2026-02-16至2026-02-16 全天关闭；2026-02-10至2026-02-10 10:00-17:00",
+        "rating": "4.7",
+        "open_time": [],
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/8158bf102edb3665d8640d833c313948"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/585a7f66b33f59d539477070ce1d7688"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/973bd3fabca36133bdba4483bf6cc31c"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "028-85223093;4001382828",
+      "id": "B0HAXYMDLY",
+      "address": "府城大道西段505号距地铁5号线市一医院站C1口步行560m",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": [],
+      "atag": "青芥炸虾球,紫薯菓,避风塘芋头糕,蜜汁叉烧包,招牌虾饺皇,招牌陈醋浸凤爪,芫茜牛肉肠,凤凰流沙包,生煎韭菜饺,松化鸡蛋挞,潮州蒸粉果,五色蔬果捞,雪花牛肉饺,麻香无骨鸭掌,焦糖冰豆花,金莎红米肠,香芒夹心椰汁糕,招牌烧卖,凉拌爽口黑木耳,招牌靓油条,灌汤姜汁小笼包,鼓油皇三丝炒面,沙爹金钱肚,柠香牛肉球,乳鸽,百合酱蒸凤爪,特色蒸排骨,荔湾艇仔粥,原只椰子炖竹丝鸡汤,双人餐,点心",
+      "name": "点都德(仁和新城店)",
+      "location": "104.053420,30.587713",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B001C8MPTN",
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "104.00",
+        "opentime2": "周一至周日 10:00-21:30",
+        "rating": "4.7",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": "菜品",
+          "url": "http://store.is.autonavi.com/showpic/0256d14e8c7bc1faf40e9fcc2a52e150"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/8158bf102edb3665d8640d833c313948"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/973bd3fabca36133bdba4483bf6cc31c"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "锦江区",
+      "featured_reviews_remake": [],
+      "tel": "028-65970031",
+      "id": "B0G16BX4UG",
+      "address": "东大街春熙路南段8号群光广场八楼",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "201",
+      "atag": "金牌虾饺皇,特色蒸排骨,百合酱蒸凤爪,原只椰子炖竹丝鸡汤,乳鸽,柠香牛肉球,安格斯黑椒牛仔骨,松化鸡蛋挞,蜜汁叉烧包,豉油皇三丝炒面,五色蔬果捞,雪花牛肉饺,麻香无骨鸭掌,焦糖冰豆花,金莎红米肠,香芒夹心椰汁糕,招牌烧卖,凉拌爽口黑木耳,招牌靓油条,灌汤姜汁小笼包,鼓油皇三丝炒面,沙爹金钱肚,金腿咸水角,金牌靓油条,荔湾艇仔粥,状元及第粥,鸡油马拉糕,明虾蟹子烧卖,青芥炸虾球,紫薯菓,避风塘芋头糕,招牌虾饺皇,招牌陈醋浸凤爪,芫茜牛肉肠,凤凰流沙包,生煎韭菜饺,潮州蒸粉果,双人餐,点心,牛肉,虾仁",
+      "name": "点都德(春熙路群光广场店)",
+      "location": "104.076893,30.653771",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "153.00",
+        "opentime2": "周一至周日 11:30-14:00,17:30-22:00",
+        "rating": "4.2",
+        "open_time": "11:30-14:00 17:30-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/612a37d73ccb0133b019e3177e19d7c8"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/9924f473c5d8ae2e5508ada3a515746b"
+        },
+        {
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/1c480515682edbc7ac6dafb9dbc09cf1"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "028-85269999",
+      "id": "B001C7XB3E",
+      "address": "人民南路四段42号凯宾斯基饭店1-2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": [],
+      "atag": "德国咸猪手,巴伐利亚家常香肠,面包圈,卡布奇诺,泡椒牛蛙,乳鸽,德国肉肠,烤猪肘,虫草鸡汤,烤面包,烤水晶肘子肉,牛肉汤,浓汤鸡煲翅,黑森林蛋糕,土豆沙拉,清咖啡,山珍菌王汤,肉肠拼盘,德国烤猪蹄,土豆泥,沙拉,烤串,烤鱼,点心,酸菜鱼",
+      "name": "和悦堂中餐厅",
+      "location": "104.066172,30.618252",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "51.00",
+        "opentime2": "周一至周五 10:00-14:30,17:00-22:30；周六至周日 10:00-22:30",
+        "rating": "4.5",
+        "open_time": "10:00-14:30 17:00-22:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LGHZJVR6/comment/content_media_external_file_100003909_1766506879149_75290594.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LGHZJVR6/comment/content_media_external_file_100003910_1766506879137_26583009.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LGHZJVR6/comment/AD15C38A_EA22_42E0_8342_473B4CAE29F6_L0_001_1500_200_1767068827189_00941011.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "18570353319",
+      "id": "B0LGHZJVR6",
+      "address": "祥云路66号1幢1号",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": [],
+      "atag": "滋补菌汤锅,跑山土鸡桑拿白菜鸡丝,跑山鸡桑拿鸡丝,桑拿黑虎虾滑,粗粮拼盘,双人餐",
+      "name": "有个院子顺德桑拿鸡(大悦城店)",
+      "location": "104.014216,30.624787",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0K645PBZV",
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "100.00",
+        "opentime2": "周一至周日 10:30-14:00,16:30-22:00",
+        "rating": "4.4",
+        "open_time": "10:30-14:00 16:30-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAN11IMI/comment/content_media_external_file_1000042900_ss__1764927963315_33308151.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAN11IMI/comment/39E5046A_62E6_4FF7_940F_6D93868959A3_L0_001_1500_200_1768925952493_54172083.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0LAN11IMI/comment/content_media_external_file_100004289_1764927963319_56170995.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "18612254689",
+      "id": "B0LAN11IMI",
+      "address": "董家湾北街方糖中心鲜海荟餐厅",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "320",
+      "atag": "年夜饭,香辣虾,鱼鲜,海鲜盛宴",
+      "name": "鲜海荟·海鲜·粤菜·川菜",
+      "location": "104.027365,30.627934",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B001C8MPTN",
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "61.00",
+        "opentime2": "周一至周日 10:00-22:00",
+        "rating": "4.4",
+        "open_time": "10:00-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0K07BIV97/comment/content_media_external_file_100001912_1767921231411_38421943.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0K07BIV97/comment/E570F2DC_6288_4DB1_BC20_C224CCB77896_L0_001_1500_200_1760581814362_68131074.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0K07BIV97/comment/686904901798e912f2667ee3c0af9303_2048_2048_80.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "锦江区",
+      "featured_reviews_remake": [],
+      "tel": "18382113170",
+      "id": "B0K07BIV97",
+      "address": "春熙路南段8号群光广场8F层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "202",
+      "atag": "红豆双皮奶,双人餐,鸡肉,牛肉",
+      "name": "千嘉渔·现煮粥底火锅·桑拿鸡(春熙路群光广场店)",
+      "location": "104.076805,30.654095",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "114.00",
+        "opentime2": "周一至周日 10:00-14:30,17:00-23:00 2026-02-10至2026-03-04 10:00-14:30,17:00-23:00",
+        "rating": "4.6",
+        "open_time": "10:00-14:30 17:00-23:00 10:00-14:30 17:00-23:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/9d597bfde2abd45da152dd42f7fe5d66"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0J0A74L0G/comment/7A5E7D38_E3B8_4ED4_A572_EF9437C96D18_L0_001_1536_2048_1731938932310_20284128.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0J0A74L0G/comment/b448800f8180ae0e8a58f4bd8ad0c050_2048_2048_80.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "青羊区",
+      "featured_reviews_remake": [],
+      "tel": "028-87072933",
+      "id": "B0J0A74L0G",
+      "address": "琴台路87号(通惠门地铁站E口步行360米)",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": [],
+      "atag": "双人餐,鸡肉,金牌烧鹅",
+      "name": "好顺德·顺德菜",
+      "location": "104.045821,30.660372",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B001C7YLJA",
+      "distance": [],
+      "keytag": "中餐",
+      "importance": [],
+      "biz_ext": {
+        "cost": "326.00",
+        "opentime2": "周一至周日 11:00-21:30",
+        "rating": "4.6",
+        "open_time": "11:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)|餐饮服务;中餐厅;火锅店",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HGM7ZLA2/comment/faeca8d6905ec90a852513370771dd74_2048_2048_80.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HGM7ZLA2/comment/content_media_external_images_media_100071068_1745334481165_77899617.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HGM7ZLA2/comment/content_media_external_images_media_768_1747222206763_12236559.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103|050117",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "028-61551333;18030606275",
+      "id": "B0HGM7ZLA2",
+      "address": "成都市高新区天泰路145号特拉克斯国际广场南楼裙楼四层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "202",
+      "atag": "吉拉多生蚝,油卤精品螺头,翡翠珍品黄玉参,堂烹北海花胶,舟山钓带,大楠黑鸡,京味鸭舌,松针黑米辽参,青团,黑松露水饺,石烧澳洲牛肉,黄油乳羊羔,招牌鹅肝炒鲜菌,黑松露焗泰国小青虾,堂烹酸汤金钩翅,藤椒鲜毛肚,黑松露捞饭,锦上红汤锅盔,清平白切鸡,西班牙5J火腿,老上海熏鱼,法式龙虾炒黑松露,古法蒸鲋鱼,酱烧鳗鱼,松露鲍鱼蒸蛋,双人餐,黄油",
+      "name": "锦上酒楼",
+      "location": "104.070425,30.591640",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": [],
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "255.00",
+        "opentime2": "周六至周日 09:30-22:00；周一至周五 10:30-22:00",
+        "rating": "4.6",
+        "open_time": "10:30-22:00",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/comment/content_service_028f9aeed2dfe5baf3d3740b0127af30_1767403864978_95989155.jpg"
+        },
+        {
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0HAB4OILV/comment/52dd1ba5f005cd6165593a00693c392e_2048_2048_80.jpg"
+        },
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/6bba8a1421babaab94ccf8cd3b8bf7ee"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "青羊区",
+      "featured_reviews_remake": [],
+      "tel": "028-87777788",
+      "id": "B0HAB4OILV",
+      "address": "锦里中路2号彩虹桥十字路口",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": [],
+      "atag": "糯米鸡,流沙包,钟水饺,豉汁蒸凤爪,虾饺,红豆双皮奶,花生杏仁露,叉烧酥,年年有鱼,杏仁酥,糍粑,沙拉,金钱肚,蝴蝶酥,黑椒牛仔骨,点心,牛肉,鸡肉,虾仁,银杏虾饺皇,粤式榨菜牛肉肠粉",
+      "name": "银杏金阁(锦里店)",
+      "location": "104.057199,30.649683",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B001C8O6GM",
+      "distance": [],
+      "keytag": "川菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "268.00",
+        "star": [],
+        "opentime2": "周一至周日 09:30-14:00,17:00-21:30",
+        "rating": "4.4",
+        "lowest_price": [],
+        "hotel_ordering": "0",
+        "open_time": "09:30-14:00 17:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)|住宿服务;宾馆酒店;宾馆酒店",
+      "photos": [
+        {
+          "provider": [],
+          "title": [],
+          "url": "https://store.is.autonavi.com/showpic/8b67b479d2f97ab1976dfa5d6525d8b1"
+        },
+        {
+          "provider": [],
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G2UP28UG/comment/content_media_external_images_media_100004814_1751344110935_84650018.jpg"
+        },
+        {
+          "provider": [],
+          "title": [],
+          "url": "https://aos-comment.amap.com/B0G2UP28UG/comment/content_media_external_images_media_100004814_1751344110934_37076652.jpg"
+        }
+      ],
+      "building": [],
+      "typecode": "050103|100100",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "028-80668666",
+      "id": "B0G2UP28UG",
+      "address": "科华北路磨子桥7号新棕北商务大厦",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "202",
+      "atag": [],
+      "name": "新廊桥-品质川菜(新棕北商务大厦店)",
+      "location": "104.073731,30.629740",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    },
+    {
+      "parent": "B0IKYZBNNO",
+      "distance": [],
+      "keytag": "粤菜",
+      "importance": [],
+      "biz_ext": {
+        "cost": "128.00",
+        "opentime2": "周一至周五 10:00-21:30；周六至周日 09:00-21:30",
+        "rating": "4.3",
+        "open_time": "10:00-21:30",
+        "meal_ordering": "0"
+      },
+      "type": "餐饮服务;中餐厅;广东菜(粤菜)",
+      "photos": [
+        {
+          "title": [],
+          "url": "http://store.is.autonavi.com/showpic/a5eab8b137bff45171b9bd638cbf1fc6"
+        }
+      ],
+      "building": [],
+      "typecode": "050103",
+      "shopinfo": "0",
+      "poiweight": [],
+      "adname": "武侯区",
+      "featured_reviews_remake": [],
+      "tel": "028-85827799",
+      "id": "B0FFJEP93W",
+      "address": "府城大道西段505号仁和新城F2层",
+      "space_num": [],
+      "pname": "四川省",
+      "biz_type": "diner",
+      "cityname": "成都市",
+      "childtype": "202",
+      "atag": [],
+      "name": "新城购物中心唐宫(仁和市集店)",
+      "location": "104.052746,30.587742",
+      "shopid": [],
+      "favorite_num": [],
+      "featured_reviews": []
+    }
+  ],
+  "status": "1",
+  "info": "OK"
+}

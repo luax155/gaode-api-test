@@ -1,0 +1,14 @@
+2026-02-06 21:09:50 - INFO - 请求URL: https://restapi.amap.com/v3/place/text
+2026-02-06 21:09:50 - INFO - 请求参数: {
+  "keywords": "餐饮服务|快餐厅|麦当劳",
+  "types": "050301",
+  "city": "眉山市",
+  "citylimit": true,
+  "output": "JSON"
+}
+2026-02-06 21:09:50 - INFO - 响应状态码: 200
+2026-02-06 21:09:50 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_USER_KEY",
+  "infocode": "10001"
+}

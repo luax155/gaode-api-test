@@ -1,0 +1,10 @@
+2026-02-06 21:09:38 - INFO - 请求URL: https://restapi.amap.com/v3/geocode/geo
+2026-02-06 21:09:38 - INFO - 请求参数: {
+  "address": "四川省眉山市仁寿县汪洋镇"
+}
+2026-02-06 21:09:38 - INFO - 响应状态码: 200
+2026-02-06 21:09:38 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_USER_KEY",
+  "infocode": "10001"
+}

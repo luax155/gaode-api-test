@@ -1,0 +1,16 @@
+2026-02-06 21:09:29 - INFO - 请求URL: https://restapi.amap.com/v3/direction/driving
+2026-02-06 21:09:29 - INFO - 请求参数: {
+  "origin": "103.731471,29.559818",
+  "destination": "zmx.zmxzmx,cj.vvvvvv",
+  "origintype": "140100",
+  "destinationtype": "060100",
+  "strategy": "10",
+  "province": "川",
+  "output": "JSON"
+}
+2026-02-06 21:09:29 - INFO - 响应状态码: 200
+2026-02-06 21:09:29 - INFO - 响应体: {
+  "status": "0",
+  "info": "INVALID_USER_KEY",
+  "infocode": "10001"
+}
