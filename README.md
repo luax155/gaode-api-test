@@ -80,8 +80,8 @@ python -m pytest Test/testcases -v --alluredir=allure-results
 allure serve allure-results
 ```
 
-### 4. 跳过特定用例
-如静态地图接口因参数问题暂不执行，可在对应测试方法上添加：
+### 4. allure测试报告
+allure网页地址:http://127.0.0.1:60394
 ```python
 @pytest.mark.skip(reason="静态地图参数格式暂未调通，暂时跳过该用例")
 ```
